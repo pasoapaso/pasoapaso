@@ -3,1116 +3,271 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Bufandas tejidas — Paso a Paso</title>
-  <meta name="description" content="Bufandas tejidas a mano por Paso a Paso. Lana suave, colores vivos y piezas únicas para invierno." />
+  <title>Bufandas tejidas a mano · Paso a Paso</title>
+  <meta name="description" content="Bufandas largas y suaves tejidas a mano en 6 colores. 16.90 €." />
+  <meta name="theme-color" content="#9ccbff" />
+  <link rel="icon" href="logo.webp" type="image/webp" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700&display=swap" rel="stylesheet" />
-
-  <style>
-
-    :root {
-      --azul: #9CCEFF;
-      --azul-claro: #cfe0f6;
-      --granate: #7a0d2a;
-      --granate-oscuro: #4d0719;
-      --granate-suave: #c86c83;
-      --crema: #fff8ec;
-      --tinta: #24030c;
-      --borde: rgba(122, 13, 42, 0.18);
-      --sombra: 0 24px 70px rgba(77, 7, 25, 0.16);
-      --radio: 28px;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at top left, rgba(255,248,236,0.42), transparent 34rem),
-        linear-gradient(180deg, var(--azul) 0%, #9CCEFF 38%, var(--crema) 100%);
-      color: var(--granate);
-      font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    img { display: block; max-width: 100%; }
-    a { color: inherit; }
-    button { font: inherit; }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: #9CCEFF;
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--borde);
-    }
-
-    .nav {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 18px 0;
-    }
-
-    .brand {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.25rem;
-      text-decoration: none;
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      font-size: 0.82rem;
-      letter-spacing: 0.04em;
-      opacity: 0.72;
-      transition: opacity 180ms ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible { opacity: 1; }
-
-    .ig-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      text-decoration: none;
-      font-size: 0.78rem;
-      font-weight: 700;
-      line-height: 1;
-      transition: transform 180ms ease, background 180ms ease;
-    }
-
-    .ig-link:hover {
-      transform: translateY(-2px);
-      background: var(--granate-oscuro);
-    }
-
-    .icon { width: 16px; height: 16px; flex: 0 0 auto; }
-
-    .saved-nav {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 28px;
-      height: 22px;
-      margin-left: 6px;
-      padding: 0 8px;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0;
-    }
-
-    main { position: relative; }
-
-    .page-hero {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: clamp(58px, 8vw, 94px) 0 clamp(42px, 6vw, 76px);
-      display: grid;
-      grid-template-columns: minmax(0, 0.95fr) minmax(280px, 0.55fr);
-      gap: clamp(32px, 6vw, 74px);
-      align-items: end;
-    }
-
-    .back-link {
-      display: inline-flex;
-      margin-bottom: 22px;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: rgba(122, 13, 42, 0.68);
-    }
-
-    .back-link:hover { color: var(--granate); }
-
-    .eyebrow {
-      margin: 0 0 16px;
-      font-size: 0.73rem;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      font-weight: 700;
-      opacity: 0.64;
-    }
-
-    .page-title,
-    .section-title,
-    .cta-title {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-weight: 400;
-      letter-spacing: -0.04em;
-      line-height: 0.95;
-    }
-
-    .page-title {
-      max-width: 760px;
-      margin: 0;
-      font-size: clamp(3.3rem, 8vw, 7.4rem);
-    }
-
-    .page-title em,
-    .section-title em,
-    .cta-title em {
-      font-style: italic;
-      color: var(--granate-suave);
-    }
-
-    .cta-title em.cta-highlight { color: var(--azul); }
-
-    .page-copy {
-      max-width: 620px;
-      margin: 24px 0 0;
-      font-size: clamp(1rem, 1.45vw, 1.18rem);
-      color: rgba(122, 13, 42, 0.74);
-    }
-
-    .page-note {
-      padding: 26px;
-      border-radius: var(--radio);
-      border: 1px solid var(--borde);
-      background: rgba(255, 248, 236, 0.36);
-      box-shadow: 0 16px 42px rgba(77, 7, 25, 0.08);
-    }
-
-    .page-note strong { display: block; margin-bottom: 10px; font-size: 1rem; }
-    .page-note p { margin: 0; color: rgba(122, 13, 42, 0.68); font-size: 0.95rem; }
-
-    .section,
-    .mix-section,
-    .products-section,
-    .saved-section {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 0 0 clamp(72px, 9vw, 112px);
-    }
-
-    .section-head,
-    .products-head {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
-      gap: 32px;
-      align-items: end;
-      margin-bottom: 28px;
-    }
-
-    .section-title { margin: 0; font-size: clamp(2.2rem, 5vw, 4.4rem); }
-    .section-copy, .products-tip { margin: 0; color: rgba(122, 13, 42, 0.68); font-size: 1rem; }
-
-    .featured-carousel {
-      position: relative;
-      overflow: hidden;
-      border-radius: 34px;
-      border: 1px solid var(--borde);
-      box-shadow: var(--sombra);
-      background: rgba(255, 248, 236, 0.38);
-      aspect-ratio: 16 / 9;
-    }
-
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-      margin-top: 40px;
-    }
-
-    .product-actions {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-top: auto;
-      padding-top: 22px;
-    }
-
-    .product-price {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--granate);
-      white-space: nowrap;
-    }
-
-    .product-actions .product-link {
-      margin-top: 0;
-    }
-    .product-card {
-      display: flex;
-      min-height: 100%;
-      flex-direction: column;
-      overflow: hidden;
-      border-radius: var(--radio);
-      background: rgba(255, 248, 236, 0.46);
-      border: 1px solid var(--borde);
-      box-shadow: 0 16px 42px rgba(77, 7, 25, 0.08);
-      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
-    }
-
-    .product-card:hover {
-      transform: translateY(-5px);
-      box-shadow: var(--sombra);
-      background: rgba(255, 248, 236, 0.62);
-    }
-
-    .product-carousel {
-      position: relative;
-      aspect-ratio: 4 / 5;
-      overflow: hidden;
-      background: rgba(122, 13, 42, 0.06);
-      border-bottom: 1px solid var(--borde);
-    }
-
-    .carousel-track,
-    .carousel-slide { width: 100%; height: 100%; }
-    .carousel-slide { display: none; }
-    .carousel-slide.is-active { display: block; }
-
-    .carousel-slide img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    /* COMBOS DENTRO DE PÁGINAS DE INVIERNO */
-
-  .combo-section {
-    width: min(1180px, calc(100% - 32px));
-    margin: 0 auto;
-    padding: 0 0 clamp(56px, 7vw, 86px);
-  }
-
-  .combo-panel {
-    padding: clamp(22px, 4vw, 34px);
-    border-radius: 34px;
-    background: rgba(122, 13, 42, 0.07);
-    border: 1px solid var(--borde);
-    box-shadow: 0 16px 42px rgba(77, 7, 25, 0.08);
-  }
-
-  .combo-head {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(240px, 0.55fr);
-    gap: 24px;
-    align-items: end;
-    margin-bottom: 20px;
-  }
-
-  .combo-copy {
-    margin: 0;
-    color: rgba(122, 13, 42, 0.68);
-    font-size: 0.98rem;
-  }
-
-  .combo-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-  }
-
-  .combo-card {
-    display: grid;
-    gap: 12px;
-    padding: 18px;
-    border-radius: 22px;
-    background: rgba(255, 248, 236, 0.72);
-    border: 1px solid rgba(122, 13, 42, 0.14);
-  }
-
-  .combo-card h3 {
-    margin: 0;
-    font-family: 'DM Serif Display', Georgia, serif;
-    font-size: clamp(1.7rem, 3vw, 2.4rem);
-    line-height: 0.95;
-    font-weight: 400;
-    letter-spacing: -0.03em;
-    color: var(--granate);
-  }
-
-  .combo-card p {
-    margin: 0;
-    color: rgba(122, 13, 42, 0.68);
-  }
-
-  .combo-actions {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    margin-top: 4px;
-  }
-
-  .combo-price {
-    font-weight: 800;
-    color: var(--granate);
-    white-space: nowrap;
-  }
-
-  .combo-actions .product-link {
-    margin-top: 0;
-  }
-
-  @media (max-width: 900px) {
-    .combo-head {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  @media (max-width: 760px) {
-    .combo-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .combo-actions {
-      align-items: stretch;
-      flex-direction: column;
-    }
-
-    .combo-actions .product-link {
-      width: 100%;
-    }
-  }
-      .photo-placeholder {
-      width: 100%;
-      height: 100%;
-      display: grid;
-      place-items: center;
-      text-align: center;
-      padding: 28px;
-      color: rgba(122, 13, 42, 0.48);
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      background:
-        linear-gradient(135deg, rgba(255,248,236,0.34), rgba(122,13,42,0.08)),
-        #9CCEFF;
-    }
-
-    .carousel-btn {
-      position: absolute;
-      top: 50%;
-      z-index: 3;
-      transform: translateY(-50%);
-      width: 42px;
-      height: 42px;
-      border: 1px solid rgba(122, 13, 42, 0.22);
-      border-radius: 50%;
-      background: rgba(255, 248, 236, 0.82);
-      color: var(--granate);
-      font-size: 2rem;
-      line-height: 1;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      transition: transform 180ms ease, background 180ms ease;
-    }
-
-    .carousel-btn:hover {
-      background: var(--crema);
-      transform: translateY(-50%) scale(1.05);
-    }
-
-    .carousel-prev { left: 14px; }
-    .carousel-next { right: 14px; }
-
-    .carousel-count {
-      position: absolute;
-      right: 14px;
-      bottom: 14px;
-      z-index: 3;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: rgba(122, 13, 42, 0.88);
-      color: var(--azul-claro);
-      font-size: 0.72rem;
-      font-weight: 700;
-    }
-
-    .product-info {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      padding: 24px;
-    }
-
-    .product-kicker {
-      margin: 0 0 8px;
-      font-size: 0.72rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: rgba(122, 13, 42, 0.58);
-    }
-
-    .product-info h3 {
-      margin: 0 0 12px;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 0.95;
-      font-weight: 400;
-      letter-spacing: -0.03em;
-      color: var(--granate);
-    }
-
-    .product-info p { margin: 0; color: rgba(122, 13, 42, 0.72); }
-
-    .product-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: fit-content;
-      margin-top: 22px;
-      padding: 10px 14px;
-      border: 0;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      font-weight: 700;
-      font-size: 0.84rem;
-      text-decoration: none;
-      cursor: pointer;
-      transition: background 180ms ease, transform 180ms ease;
-    }
-
-    .product-link:hover { background: var(--granate-oscuro); transform: translateY(-2px); }
-    .product-link.is-saved { background: var(--granate-oscuro); }
-
-    .saved-panel {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(300px, 0.7fr);
-      gap: 28px;
-      align-items: start;
-      padding: clamp(28px, 5vw, 48px);
-      border-radius: 34px;
-      background: rgba(122, 13, 42, 0.07);
-      border: 1px solid var(--borde);
-    }
-
-    .saved-copy { max-width: 56ch; margin: 18px 0 0; color: rgba(122, 13, 42, 0.72); }
-
-    .saved-box {
-      padding: 22px;
-      border-radius: 24px;
-      background: rgba(255, 248, 236, 0.52);
-      border: 1px solid var(--borde);
-    }
-
-    .saved-empty { color: rgba(122, 13, 42, 0.58); font-size: 0.95rem; }
-
-    .saved-list {
-      display: grid;
-      gap: 10px;
-      list-style: none;
-      padding: 0;
-      margin: 0 0 20px;
-    }
-
-    .saved-list:empty { margin: 0; }
-
-    .saved-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 14px;
-      border-radius: 16px;
-      background: rgba(255, 248, 236, 0.72);
-      border: 1px solid rgba(122, 13, 42, 0.14);
-      color: var(--granate);
-      font-weight: 700;
-    }
-
-    .saved-remove {
-      border: 0;
-      background: transparent;
-      color: rgba(122, 13, 42, 0.58);
-      cursor: pointer;
-      font-size: 0.82rem;
-      font-weight: 700;
-    }
-
-    .saved-remove:hover { color: var(--granate); text-decoration: underline; }
-
-    .order-form {
-      display: grid;
-      gap: 14px;
-      margin-top: 20px;
-    }
-
-    .order-form label {
-      display: grid;
-      gap: 7px;
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: rgba(122, 13, 42, 0.62);
-    }
-
-    .order-form input {
-      width: 100%;
-      min-height: 46px;
-      border: 1px solid rgba(122, 13, 42, 0.22);
-      border-radius: 999px;
-      padding: 0 16px;
-      background: rgba(255, 248, 236, 0.8);
-      color: var(--granate);
-      font: inherit;
-      outline: none;
-    }
-
-    .order-form input:focus { border-color: var(--granate); }
-
-    .order-button {
-      min-height: 48px;
-      border: 0;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      font: inherit;
-      font-weight: 700;
-      cursor: pointer;
-      transition: transform 180ms ease, background 180ms ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    .order-button:hover { transform: translateY(-2px); background: var(--granate-oscuro); }
-
-    .email-preview {
-      margin-top: 20px;
-      padding: 18px;
-      border-radius: 20px;
-      background: rgba(255, 248, 236, 0.76);
-      border: 1px solid rgba(122, 13, 42, 0.16);
-    }
-
-    .email-preview-title {
-      margin: 0 0 12px;
-      font-weight: 700;
-      color: var(--granate);
-    }
-
-    .email-preview pre {
-      margin: 0;
-      white-space: pre-wrap;
-      font: inherit;
-      color: rgba(122, 13, 42, 0.72);
-      background: rgba(156, 206, 255, 0.22);
-      border-radius: 16px;
-      padding: 14px;
-    }
-
-    .email-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .order-link { text-decoration: none; }
-
-    .order-button-secondary {
-      background: rgba(122, 13, 42, 0.12);
-      color: var(--granate);
-    }
-
-    .order-button-secondary:hover { background: rgba(122, 13, 42, 0.18); }
-
-    .cta-band { background: var(--granate); color: var(--azul-claro); }
-
-    .cta-inner {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: clamp(58px, 8vw, 96px) 0;
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
-      gap: 32px;
-      align-items: center;
-    }
-
-    .cta-title { margin: 0; font-size: clamp(2.6rem, 6vw, 5.2rem); }
-    .cta-text { margin: 18px 0 0; color: rgba(207, 224, 246, 0.72); max-width: 52ch; }
-    .cta-actions { display: grid; gap: 12px; }
-
-    .cta-card {
-      display: block;
-      padding: 22px;
-      border-radius: 24px;
-      background: rgba(207, 224, 246, 0.08);
-      border: 1px solid rgba(207, 224, 246, 0.22);
-      text-decoration: none;
-      transition: transform 180ms ease, background 180ms ease;
-    }
-
-    .cta-card:hover { transform: translateY(-3px); background: rgba(207, 224, 246, 0.12); }
-
-    .cta-label {
-      display: block;
-      margin-bottom: 6px;
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      opacity: 0.66;
-      font-weight: 700;
-    }
-
-    .cta-value {
-      display: block;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.55rem;
-      letter-spacing: -0.02em;
-      line-height: 1.05;
-    }
-
-    .site-footer {
-      border-top: 1px solid var(--borde);
-      padding: 28px 0;
-      background: rgba(255, 248, 236, 0.42);
-    }
-
-    .footer-inner {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      color: rgba(122, 13, 42, 0.62);
-      font-size: 0.86rem;
-    }
-
-    .footer-brand {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.1rem;
-      color: var(--granate);
-    }
-
-    @media (max-width: 980px) {
-      .page-hero,
-      .section-head,
-      .products-head,
-      .saved-panel,
-      .cta-inner { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 760px) {
-      .products-grid { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 680px) {
-      .nav { padding: 14px 0; }
-      .nav-links { display: none; }
-      .ig-link { padding: 10px 12px; font-size: 0; gap: 0; }
-      .ig-link .icon { margin: 0; }
-      .page-title { font-size: clamp(3rem, 15vw, 5rem); }
-      .product-link { width: 100%; }
-      .cta-value { font-size: 1.28rem; }
-      .email-actions { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 680px) {
-      .product-actions {
-        align-items: stretch;
-      }
-
-      .product-actions .product-link {
-        width: 100%;
-      }
-
-      .product-price {
-        padding-top: 10px;
-      }
-    }
-    @media (max-width: 980px) {
-      .featured-carousel {
-        aspect-ratio: 16 / 9;
-      }
-    }
-
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="tienda.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <nav class="nav" aria-label="Navegación principal">
-      <a href="index.html" class="brand">Paso a Paso</a>
+      <a href="index.html" class="brand">paso a paso</a>
 
       <ul class="nav-links">
-        <li><a href="index.html#coleccion">Colección</a></li>
+        <li><a href="index.html#tienda">Tienda</a></li>
+        <li><a href="index.html#combos">Combos</a></li>
         <li><a href="index.html#nosotras">Nosotras</a></li>
-        <li><a href="#guardados">Guardadas <span id="saved-count" class="saved-nav">0</span></a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
       </ul>
 
-      <a href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener" class="ig-link" aria-label="Abrir Instagram de Paso a Paso">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
-        </svg>
-        @pasoapaso______
-      </a>
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener" aria-label="Instagram de Paso a Paso"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"/></svg></a>
+        <button class="order-btn" type="button" data-open-order>
+          <span class="order-label">Pedido</span><span class="order-count" data-order-count>0</span>
+        </button>
+      </div>
     </nav>
   </header>
 
   <main>
     <section class="page-hero" aria-labelledby="page-title">
-      <div>
-        <a class="back-link" href="index.html#coleccion">← Volver a la colección</a>
-        <p class="eyebrow">Colección · Bufandas</p>
-        <h1 id="page-title" class="page-title">Bufandas <em>paso a paso.</em></h1>
-        <p class="page-copy">Bufandas suaves, largas y con color para cambiar cualquier look de invierno. Hechas punto a punto, sin producción en masa.</p>
-      </div>
-
-      <aside class="page-note" aria-label="Nota sobre la colección">
-        <strong>Cada color cambia la pieza</strong>
-        <p>Los tonos disponibles pueden variar según la lana. Guarda las que te gusten y escríbenos para ver disponibilidad.</p>
-      </aside>
-    </section>
-
-    <section class="mix-section" aria-labelledby="mix-title">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">Bufandas en uso</p>
-          <h2 id="mix-title" class="section-title">Color, lana y <em>abrigo.</em></h2>
+      <div class="page-hero-inner">
+        <a class="back" href="index.html#tienda">← Toda la tienda</a>
+        <div class="page-hero-center">
+          <p class="eyebrow">Invierno</p>
+          <h1 id="page-title" class="display">Bufandas<em>.</em></h1>
+          <p class="lead">Largas, suaves y con textura. La forma más fácil de darle color al invierno.</p>
+          <div class="hero-palette" aria-hidden="true"><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span></div>
+          <ul class="chips"><li>6 colores</li></ul>
         </div>
-      </div>
-
-      <div class="featured-carousel" data-carousel>
-        <div class="carousel-track">
-          <div class="carousel-slide is-active">
-            <img src="bufandas/IMG_6104.JPG" alt="Bufandas verde y morada en look de exterior" />
-          </div>
-          <div class="carousel-slide">
-           <img src="bufandas/20251123-142306425.JPG" alt="Bufandas azul y verde en look de exterior" />
-          </div>
-          <div class="carousel-slide">
-           <img src="bufandas/20251123-150145820.JPG" alt="Bufandas verde y morada en look de exterior" />
-          </div>
-        </div>
-
-        <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">‹</button>
-        <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">›</button>
-        <span class="carousel-count">1 / 6</span>
       </div>
     </section>
 
-    <section class="products-section" aria-labelledby="products-title">
-      <div class="products-head">
-        <div>
-          <p class="eyebrow">Colores</p>
-          <h2 id="products-title" class="section-title">Elige tu <em>bufanda.</em></h2>
+    <section class="section" aria-label="Productos">
+      <div class="wrap">
+      <article id="bufanda" class="product" data-product="Bufanda" data-price="16.90">
+        <div class="gallery">
+          <div class="gallery-main">
+            <img src="bufandas/IMG_4628.webp" alt="Bufanda · Azul" data-color="azul" />
+            <img src="bufandas/IMG_6823.webp" alt="Bufanda · Azul" data-color="azul" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_7103.webp" alt="Bufanda · Azul" data-color="azul" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_5925.webp" alt="Bufanda · Azul" data-color="azul" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6795.webp" alt="Bufanda · Azul" data-color="azul" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6796.webp" alt="Bufanda · Azul" data-color="azul" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_7930.webp" alt="Bufanda · Verde" data-color="verde" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_1696.webp" alt="Bufanda · Verde" data-color="verde" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_5855.webp" alt="Bufanda · Verde" data-color="verde" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_7172.webp" alt="Bufanda · Verde" data-color="verde" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6771.webp" alt="Bufanda · Amarillo" data-color="amarillo" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6826.webp" alt="Bufanda · Morado" data-color="morado" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6792.webp" alt="Bufanda · Morado" data-color="morado" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_5834.webp" alt="Bufanda · Morado" data-color="morado" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_4513.webp" alt="Bufanda · Rosa" data-color="rosa" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6810.webp" alt="Bufanda · Rosa" data-color="rosa" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6798.webp" alt="Bufanda · Rosa" data-color="rosa" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6800.webp" alt="Bufanda · Rosa" data-color="rosa" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6825.webp" alt="Bufanda · Marrón" data-color="marron" loading="lazy" decoding="async" />
+            <img src="bufandas/IMG_6797.webp" alt="Bufanda · Marrón" data-color="marron" loading="lazy" decoding="async" />
+            <button class="gallery-btn gallery-prev" type="button" aria-label="Foto anterior">‹</button>
+            <button class="gallery-btn gallery-next" type="button" aria-label="Foto siguiente">›</button>
+            <span class="gallery-caption" hidden></span>
+            <span class="gallery-count"></span>
+          </div>
+          <div class="gallery-dots"></div>
         </div>
-        <p class="products-tip">Puedes guardar las piezas que te interesen y después preparar un correo con tu selección.</p>
-      </div>
 
-      <div class="products-grid">
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-          <div class="carousel-slide is-active">
-            <img src="bufandas/IMG_4628.JPG" alt="Bufanda azul con bolso y mitones a juego" />
-          </div>
-          <div class="carousel-slide">  
-            <img src="bufandas/IMG_6823.JPG" alt="Detalle de bufanda azul con mitones a juego" />
-          </div>
-          <div class="carousel-slide">  
-            <img src="bufandas/IMG_7103.JPG" alt="Primer plano de bufanda azul con mitones" />
-          </div>
-          <div class="carousel-slide">  
-            <img src="bufandas/IMG_5925.JPG" alt="Bufanda azul en look de ciudad" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6795.JPG" alt="Detalle de etiqueta en bufanda azul" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6796.JPG" alt="Bufanda azul tejida a mano sobre fondo blanco" />
-          </div>
-            </div>
+        <div class="product-info">
+          <p class="product-kicker">Punto con textura</p>
+          <h2 class="product-name">Bufanda</h2>
+          <p class="product-price">16.90 €</p>
+          <p class="product-desc">Larga y suave. Dale dos vueltas o déjala caer: queda bien de las dos formas.</p>
 
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">‹</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">›</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Bufanda</p>
-            <h3>Bufanda azul</h3>
-            <p>Azul intenso con contraste celeste. Suave, llamativo y hecho para levantar cualquier look de invierno.</p>
-            <div class="product-actions">
-              <strong class="product-price">16.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Bufanda azul">Guardar pieza</button>
+          <fieldset class="picker">
+            <legend>Color: <span class="picker-value">elige uno</span></legend>
+          <div class="picker-group">
+            <div class="swatches">
+              <label class="swatch-option" title="Azul"><input type="radio" name="color-bufandas-bufanda" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Azul</span></label>
+              <label class="swatch-option" title="Verde"><input type="radio" name="color-bufandas-bufanda" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Verde</span></label>
+              <label class="swatch-option" title="Amarillo"><input type="radio" name="color-bufandas-bufanda" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Amarillo</span></label>
+              <label class="swatch-option" title="Morado"><input type="radio" name="color-bufandas-bufanda" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Morado</span></label>
+              <label class="swatch-option" title="Rosa"><input type="radio" name="color-bufandas-bufanda" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Rosa</span></label>
+              <label class="swatch-option" title="Marrón"><input type="radio" name="color-bufandas-bufanda" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Marrón</span></label>
             </div>
           </div>
-        </article>
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-          <div class="carousel-slide is-active">
-            <img src="bufandas/IMG_7930.JPG" alt="Bufanda verde con gorro a juego" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_1696.JPG" alt="Bufanda verde en look de viaje" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_5855.JPG" alt="Bufanda verde en exterior con vistas" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_7172.JPG" alt="Detalle de bufanda verde en look rojo" />
-          </div>
-            </div>
+            <p class="photo-note" data-photo-note role="status" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Aún no tenemos foto de este color. ¡Pídenosla y te la enseñamos!</span></p>
+            <p class="picker-error" role="alert" hidden>Elige un color para añadirlo a tu pedido.</p>
+          </fieldset>
 
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">‹</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">›</button>
-            <span class="carousel-count">1 / 3</span>
+          <div class="product-buy">
+            <button class="btn btn-primary btn-block" type="button" data-add>Añadir al pedido <span class="arrow">→</span></button>
           </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Bufanda</p>
-            <h3>Bufanda verde</h3>
-            <p>Verde suave con mucha textura. Una pieza cómoda, diferente y con mucho carácter.</p>
-            <div class="product-actions">
-              <strong class="product-price">16.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Bufanda verde">Guardar pieza</button>
-            </div>          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-          <div class="carousel-slide is-active">
-            <img src="bufandas/IMG_6771.JPG" alt="Bufanda amarilla con gorro a juego en exterior" />
-          </div>
-          <div class="carousel-slide">
-            <div class="photo-placeholder">Más fotos pronto</div>
-          </div>
-            </div>
-
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">‹</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">›</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Bufanda</p>
-            <h3>Bufanda amarilla</h3>
-            <p>Amarillo y blanco, luminoso y divertido. De esos colores que cambian el look entero.</p>
-            <div class="product-actions">
-              <strong class="product-price">16.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Bufanda amarilla">Guardar pieza</button>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6826.JPG" alt="Bufanda morada con mitones a juego" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6792.JPG" alt="Bufanda morada tejida a mano sobre fondo blanco" />
-          </div>
-          <div class="carousel-slide is-active">
-            <img src="bufandas/IMG_5834.JPG" alt="Bufanda morada con chaqueta amarilla" />
-          </div>
-            </div>
-
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">‹</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">›</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Bufanda</p>
-            <h3>Bufanda morada</h3>
-            <p>Morado con contraste oscuro. Una pieza especial, de serie pequeña y con mucha personalidad.</p>
-            <div class="product-actions">
-              <strong class="product-price">16.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Bufanda morada">Guardar pieza</button>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-          <div class="carousel-slide is-active">
-            <img src="bufandas/IMG_4513.JPG" alt="Bufanda rosa con gorro a juego en look de calle" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6810.JPG" alt="Bufanda rosa con gorro rosa a juego" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6798.JPG" alt="Bufanda rosa tejida a mano sobre fondo blanco" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6800.JPG" alt="Detalle de textura rosa y blanca" />
-          </div>  
-            </div>
-
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">‹</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">›</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Bufanda</p>
-            <h3>Bufanda rosa</h3>
-            <p>Rosa y blanco, suave y con textura. Una pieza dulce, pero con presencia.</p>
-            <div class="product-actions">
-              <strong class="product-price">16.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Bufanda rosa">Guardar pieza</button>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-          <div class="carousel-slide is-active">
-            <img src="bufandas/IMG_6825.JPG" alt="Bufanda marrón tejida a mano sobre fondo blanco" />
-          </div>
-          <div class="carousel-slide">
-            <img src="bufandas/IMG_6797.JPG" alt="Detalle de etiqueta en bufanda marrón" />
-          </div>
-            </div>
-
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">‹</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">›</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Bufanda</p>
-            <h3>Bufanda marrón</h3>
-            <p>Marrón cálido, suave y fácil de combinar. Un básico especial, hecho con textura y calma.</p>
-            <div class="product-actions">
-              <strong class="product-price">16.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Bufanda marrón">Guardar pieza</button>
-            </div>
-          </div>
-        </article>
+          <ul class="product-notes"><li>Hecho a mano</li><li>Piezas únicas</li><li>Sin pago online: te confirmamos por email</li></ul>
+        </div>
+      </article>
       </div>
     </section>
 
-    <section class="combo-section" aria-labelledby="combos-bufandas-title">
-      <div class="combo-panel">
-        <div class="combo-head">
+    <section class="section section-tight" aria-labelledby="lookbook-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="lookbook-title" class="title">Así <em>se llevan.</em></h2>
+        </div>
+      </div>
+      <div class="wrap lookbook">
+        <div class="lookbook-track" style="--dur:40s">
+          <figure><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/IMG_6104.webp" alt="" loading="lazy" decoding="async" /></figure>
+          <figure aria-hidden="true"><img src="bufandas/20251123-142306425.webp" alt="" loading="lazy" decoding="async" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" aria-labelledby="combos-title">
+      <div class="wrap">
+        <div class="section-head">
           <div>
-            <p class="eyebrow">Combos especiales</p>
-            <h2 id="combos-bufandas-title" class="section-title">Combina tu <em>bufanda.</em></h2>
+            <p class="eyebrow">Combos de invierno</p>
+            <h2 id="combos-title" class="title">Mejor <em>en pareja.</em></h2>
           </div>
-
-          <p class="combo-copy">
-            Packs de invierno con precio especial. Añade el combo que te guste y lo incluimos en tu selección.
-          </p>
         </div>
-
-        <div class="combo-grid">
-          <article class="combo-card">
-            <h3>Mitones + Bufanda</h3>
-            <p>Para llevar manos y cuello calentitos, con colores que podemos combinar entre sí.</p>
-            <div class="combo-actions">
-              <strong class="combo-price">32.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Combo Mitones + Bufanda — 32.90 €" data-save-label="Añadir combo">Añadir combo</button>
+      <div class="combos is-two">
+        <article class="combo" data-product="Combo Mitones + Bufanda" data-price="32.90">
+          <div class="combo-head">
+            <span class="combo-name">Mitones + Bufanda</span>
+            <span class="combo-price">32.90 €</span>
+          </div>
+          <fieldset class="picker picker-sm" data-part="Mitones">
+            <legend>Mitones: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-mb-mitones" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Mitones Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-mb-mitones" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Mitones Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-mb-mitones" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Mitones Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-mb-mitones" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Mitones Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-mb-mitones" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Mitones Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-mb-mitones" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Mitones Marrón</span></label>
             </div>
-          </article>
-
-          <article class="combo-card">
-            <h3>Bufanda + Gorro</h3>
-            <p>Un pack suave, cómodo y hecho a mano para los días más fríos.</p>
-            <div class="combo-actions">
-              <strong class="combo-price">24.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Combo Bufanda + Gorro — 24.90 €" data-save-label="Añadir combo">Añadir combo</button>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <fieldset class="picker picker-sm" data-part="Bufanda">
+            <legend>Bufanda: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-mb-bufanda" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Bufanda Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-mb-bufanda" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Bufanda Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-mb-bufanda" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Bufanda Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-mb-bufanda" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Bufanda Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-mb-bufanda" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Bufanda Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-mb-bufanda" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Bufanda Marrón</span></label>
             </div>
-          </article>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <button class="btn btn-primary btn-block" type="button" data-add data-label="Añadir combo">Añadir combo</button>
+        </article>
+        <article class="combo" data-product="Combo Bufanda + Gorro" data-price="24.90">
+          <div class="combo-head">
+            <span class="combo-name">Bufanda + Gorro</span>
+            <span class="combo-price">24.90 €</span>
+          </div>
+          <fieldset class="picker picker-sm" data-part="Bufanda">
+            <legend>Bufanda: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-bg-bufanda" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Bufanda Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-bg-bufanda" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Bufanda Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-bg-bufanda" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Bufanda Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-bg-bufanda" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Bufanda Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-bg-bufanda" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Bufanda Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-bg-bufanda" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Bufanda Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <fieldset class="picker picker-sm" data-part="Gorro">
+            <legend>Gorro: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-bg-gorro" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Gorro Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-bg-gorro" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Gorro Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-bg-gorro" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Gorro Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-bg-gorro" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Gorro Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-bg-gorro" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Gorro Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-bg-gorro" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Gorro Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <button class="btn btn-primary btn-block" type="button" data-add data-label="Añadir combo">Añadir combo</button>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" aria-labelledby="cross-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="cross-title" class="title">Completa <em>el look.</em></h2>
+        </div>
+        <div class="tiles is-three">
+        <a class="tile" href="balaclavas.html">
+          <img src="balaclavas/balaclava_abierto_peludo_azul5.webp" alt="" loading="lazy" decoding="async" />
+          <span class="tile-tag">Nuevo</span>
+          <span class="tile-body">
+            <span><span class="tile-name">Balaclavas</span><span class="tile-price">25.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="gorros.html">
+          <img src="gorros/IMG_6813.webp" alt="" loading="lazy" decoding="async" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Gorros</span><span class="tile-price">17.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="mitones.html">
+          <img src="mitones/IMG_6839.webp" alt="" loading="lazy" decoding="async" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Mitones</span><span class="tile-price">19.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
         </div>
       </div>
     </section>
-    <section id="guardados" class="saved-section" aria-labelledby="saved-title">
-      <div class="saved-panel">
-        <div>
-          <p class="eyebrow">Tus guardados</p>
-          <h2 id="saved-title" class="section-title">Piezas que te <em>gustan.</em></h2>
-          <p class="saved-copy">
-            Guarda las bufandas que te interesan y mándanos un correo con tu selección. No es una compra automática: te responderemos con disponibilidad, colores y tiempos.
-          </p>
-        </div>
 
-        <div class="saved-box">
-          <div id="saved-empty" class="saved-empty">Todavía no has guardado ninguna pieza o combo.</div>
-          <ul id="saved-list" class="saved-list" aria-label="Piezas guardadas"></ul>
-
-          <form id="order-form" class="order-form">
-            <label>
-              Tu nombre
-              <input type="text" id="customer-name" name="name" placeholder="Ej. Lucía" required />
-            </label>
-
-            <label>
-              Tu email
-              <input type="email" id="customer-email" name="email" placeholder="Ej. lucia@email.com" required />
-            </label>
-
-            <button class="order-button" type="submit">Preparar email de pedido</button>
-          </form>
-
-          <div id="email-preview" class="email-preview" hidden>
-            <p class="email-preview-title">Email preparado</p>
-            <pre id="email-body-preview"></pre>
-
-            <div class="email-actions">
-              <a id="open-email-link" class="order-button order-link" href="#">Enviar</a>
-              <button id="copy-email-button" class="order-button order-button-secondary" type="button">Copiar</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-band" aria-labelledby="cta-title">
+    <section id="contacto" class="cta-band" aria-labelledby="contacto-title">
       <div class="cta-inner">
         <div>
-          <p class="eyebrow">Pedidos</p>
-          <h2 id="cta-title" class="cta-title">¿Te hacemos una bufanda <em class="cta-highlight">con tu color?</em></h2>
-          <p class="cta-text">Guarda tus favoritos o escríbenos directamente. Te contamos disponibilidad, colores y tiempo de preparación.</p>
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title" class="title">¿Hacemos una pieza <em>para ti?</em></h2>
+          <p class="cta-text">Escríbenos por Instagram con el modelo que te gusta. Te contamos disponibilidad, colores y tiempos de preparación.</p>
         </div>
-
-        <div class="cta-actions">
-          <a class="cta-card" href="#guardados">
-            <span class="cta-label">Selección</span>
-            <span class="cta-value">Ver guardados</span>
+        <div class="contact-cards">
+          <a class="contact-card" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener">
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">@pasoapaso______</span>
+            <span class="contact-desc">Novedades, colores disponibles, piezas terminadas y un poco del proceso.</span>
           </a>
-
-          <a class="cta-card" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener">
-            <span class="cta-label">Instagram</span>
-            <span class="cta-value">@pasoapaso______</span>
+          <a class="contact-card" href="mailto:pasoapasoacc@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">pasoapasoacc@gmail.com</span>
+            <span class="contact-desc">Para pedidos, dudas o colaboraciones.</span>
           </a>
         </div>
       </div>
@@ -1121,155 +276,10 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span class="footer-brand">Paso a Paso</span>
-      <span>Accesorios hechos a mano · Series pequeñas · No hay dos iguales</span>
+      <a href="index.html" class="brand">paso a paso</a>
+      <ul class="footer-links"><li><a href="balaclavas.html">Balaclavas</a></li><li><a href="gorros.html">Gorros</a></li><li><a href="bufandas.html">Bufandas</a></li><li><a href="mitones.html">Mitones</a></li><li><a href="bolsos.html">Bolsos</a></li><li><a href="cinturones.html">Cinturones</a></li><li><a href="collares.html">Collares</a></li></ul>
+      <span>Tejido a mano en Madrid · Desde 2025</span>
     </div>
   </footer>
-
-
-  <script>
-    document.querySelectorAll('[data-carousel]').forEach((carousel) => {
-      const slides = Array.from(carousel.querySelectorAll('.carousel-slide'));
-      const prev = carousel.querySelector('[data-carousel-prev]');
-      const next = carousel.querySelector('[data-carousel-next]');
-      const count = carousel.querySelector('.carousel-count');
-      let current = 0;
-
-      function showSlide(index) {
-        current = (index + slides.length) % slides.length;
-        slides.forEach((slide, slideIndex) => {
-          slide.classList.toggle('is-active', slideIndex === current);
-        });
-        if (count) count.textContent = `${current + 1} / ${slides.length}`;
-      }
-
-      if (prev) prev.addEventListener('click', () => showSlide(current - 1));
-      if (next) next.addEventListener('click', () => showSlide(current + 1));
-      showSlide(0);
-    });
-
-    const savedKey = 'pasoapaso-bufandas-guardados';
-    const saveButtons = Array.from(document.querySelectorAll('.product-save'));
-    const savedList = document.getElementById('saved-list');
-    const savedEmpty = document.getElementById('saved-empty');
-    const savedCount = document.getElementById('saved-count');
-    const orderForm = document.getElementById('order-form');
-    const emailPreview = document.getElementById('email-preview');
-    const emailBodyPreview = document.getElementById('email-body-preview');
-    const openEmailLink = document.getElementById('open-email-link');
-    const copyEmailButton = document.getElementById('copy-email-button');
-
-    function getSavedItems() {
-      try { return JSON.parse(localStorage.getItem(savedKey)) || []; }
-      catch (error) { return []; }
-    }
-
-    function setSavedItems(items) {
-      localStorage.setItem(savedKey, JSON.stringify(items));
-    }
-
-    function renderSavedItems() {
-      const items = getSavedItems();
-      if (savedList) savedList.innerHTML = '';
-      if (savedCount) savedCount.textContent = items.length;
-      if (savedEmpty) savedEmpty.style.display = items.length === 0 ? 'block' : 'none';
-
-      if (savedList) {
-        items.forEach((item) => {
-          const li = document.createElement('li');
-          li.className = 'saved-item';
-          const name = document.createElement('span');
-          name.textContent = item;
-          const remove = document.createElement('button');
-          remove.type = 'button';
-          remove.className = 'saved-remove';
-          remove.textContent = 'Quitar';
-          remove.addEventListener('click', () => {
-            setSavedItems(getSavedItems().filter((savedItem) => savedItem !== item));
-            renderSavedItems();
-          });
-          li.appendChild(name);
-          li.appendChild(remove);
-          savedList.appendChild(li);
-        });
-      }
-
-      saveButtons.forEach((button) => {
-        const product = button.dataset.product;
-        const isSaved = items.includes(product);
-        button.classList.toggle('is-saved', isSaved);
-        button.textContent = isSaved ? 'Guardado ✓' : (button.dataset.saveLabel || 'Guardar pieza');
-      });
-    }
-
-    saveButtons.forEach((button) => {
-      button.addEventListener('click', () => {
-        const product = button.dataset.product;
-        const items = getSavedItems();
-        if (items.includes(product)) {
-          setSavedItems(items.filter((item) => item !== product));
-        } else {
-          setSavedItems([...items, product]);
-        }
-        renderSavedItems();
-      });
-    });
-
-    if (orderForm) {
-      orderForm.addEventListener('submit', (event) => {
-        event.preventDefault();
-        const items = getSavedItems();
-        const name = document.getElementById('customer-name').value.trim();
-        const email = document.getElementById('customer-email').value.trim();
-
-        if (items.length === 0) {
-          alert('Guarda al menos una pieza antes de preparar el email.');
-          return;
-        }
-        if (!name || !email) {
-          alert('Rellena tu nombre y tu email.');
-          return;
-        }
-
-        const subject = 'Pedido de piezas guardadas — Paso a Paso';
-        const body = `Hola!
-
-Me llamo ${name} y mi correo es ${email}.
-
-Me gustaría hacer un pedido de las piezas que he guardado:
-
-${items.map((item) => `- ${item}`).join('\n')}
-
-¿Me podéis decir disponibilidad, colores y tiempo de preparación?
-
-Gracias!`;
-
-        const mailto = `mailto:pasoapasoacc@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
-        if (emailPreview && emailBodyPreview && openEmailLink) {
-          emailPreview.hidden = false;
-          emailBodyPreview.textContent = body;
-          openEmailLink.href = mailto;
-        }
-      });
-    }
-
-    if (copyEmailButton) {
-      copyEmailButton.addEventListener('click', async () => {
-        const text = emailBodyPreview ? emailBodyPreview.textContent : '';
-        if (!text) return;
-        try {
-          await navigator.clipboard.writeText(text);
-          copyEmailButton.textContent = 'Copiado ✓';
-          setTimeout(() => { copyEmailButton.textContent = 'Copiar'; }, 1600);
-        } catch (error) {
-          alert('No se ha podido copiar automáticamente. Puedes seleccionar el texto y copiarlo manualmente.');
-        }
-      });
-    }
-
-    renderSavedItems();
-  </script>
-
 </body>
 </html>

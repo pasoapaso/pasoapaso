@@ -3,1084 +3,335 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Paso a Paso — Accesorios hechos a mano</title>
-  <meta name="description" content="Accesorios hechos a mano por Paso a Paso: bolsos, gorros, bufandas, mitones, collares y cinturones." />
+  <title>Accesorios tejidos a mano · Paso a Paso</title>
+  <meta name="description" content="Paso a Paso: balaclavas, gorros, bufandas, mitones, bolsos, cinturones y collares tejidos a mano en Madrid. Series pequeñas, no hay dos iguales." />
+  <meta name="theme-color" content="#9ccbff" />
+  <link rel="icon" href="logo.webp" type="image/webp" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700&display=swap" rel="stylesheet" />
-
-  <style>
-    :root {
-      --azul: #9CCEFF;
-      --azul-claro: #cfe0f6;
-      --granate: #7a0d2a;
-      --granate-oscuro: #4d0719;
-      --granate-suave: #c86c83;
-      --crema: #fff8ec;
-      --tinta: #24030c;
-      --borde: rgba(122, 13, 42, 0.18);
-      --sombra: 0 24px 70px rgba(77, 7, 25, 0.16);
-      --radio: 28px;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at top left, rgba(255,248,236,0.42), transparent 34rem),
-        linear-gradient(180deg, var(--azul) 0%, #9CCEFF 46%, var(--crema) 100%);
-      color: var(--granate);
-      font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    /* HEADER */
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: #9CCEFF;
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--borde);
-    }
-
-    .nav {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 18px 0;
-    }
-
-    .brand {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.25rem;
-      text-decoration: none;
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      font-size: 0.82rem;
-      letter-spacing: 0.04em;
-      opacity: 0.72;
-      transition: opacity 180ms ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible {
-      opacity: 1;
-    }
-
-    .ig-link,
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 700;
-      line-height: 1;
-      transition: transform 180ms ease, background 180ms ease, color 180ms ease, border-color 180ms ease;
-    }
-
-    .ig-link {
-      padding: 10px 16px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      font-size: 0.78rem;
-    }
-
-    .ig-link:hover,
-    .button:hover {
-      transform: translateY(-2px);
-    }
-
-    .icon {
-      width: 16px;
-      height: 16px;
-      flex: 0 0 auto;
-    }
-
-    main {
-      position: relative;
-    }
-
-    /* HERO */
-
-    .hero {
-      width: min(1180px, calc(100% - 32px));
-      min-height: calc(100vh - 72px);
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: clamp(64px, 8vw, 104px) 0 clamp(56px, 7vw, 88px);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-logo {
-    width: min(310px, 68vw);
-    aspect-ratio: 12 / 13;
-    margin: 0 auto 2.4rem;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 3px solid rgba(122, 13, 42, 0.16);
-    box-shadow: var(--sombra);
-    background: #9CCEFF;
-    opacity: 0;
-    animation: fadeUp 0.7s 0.1s forwards;
-    }
-
-    .hero-logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    padding: 1px;
-    border-radius: 50%;
-    box-sizing: border-box;
-    }
-
-    .hero-kicker,
-    .eyebrow {
-      margin: 0 0 16px;
-      font-size: 0.73rem;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      font-weight: 700;
-      opacity: 0.64;
-    }
-
-    .hero-kicker {
-      margin-bottom: 1.25rem;
-      opacity: 0;
-      animation: fadeUp 0.6s 0.25s forwards;
-    }
-
-    .hero-title,
-    .section-title,
-    .contact-title {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-weight: 400;
-      letter-spacing: -0.04em;
-      line-height: 0.95;
-    }
-
-    .hero-title {
-      max-width: 900px;
-      margin: 0;
-      font-size: clamp(3.2rem, 8vw, 7.2rem);
-      color: var(--granate);
-      opacity: 0;
-      animation: fadeUp 0.7s 0.35s forwards;
-    }
-
-    .hero-title em,
-    .section-title em,
-    .contact-title em {
-      font-style: italic;
-      color: var(--granate-suave);
-    }
-
-    .hero-sub {
-      max-width: 590px;
-      margin: 1.35rem auto 0;
-      font-size: clamp(1rem, 1.6vw, 1.18rem);
-      color: rgba(122, 13, 42, 0.72);
-      opacity: 0;
-      animation: fadeUp 0.7s 0.45s forwards;
-    }
-
-    .hero-tags {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 2rem;
-      opacity: 0;
-      animation: fadeUp 0.7s 0.55s forwards;
-    }
-
-    .pill {
-      padding: 8px 15px;
-      border-radius: 999px;
-      border: 1px solid rgba(122, 13, 42, 0.22);
-      background: rgba(255, 248, 236, 0.32);
-      color: rgba(122, 13, 42, 0.76);
-      font-size: 0.82rem;
-      font-weight: 700;
-    }
-
-    .pill.accent {
-      background: var(--granate);
-      color: var(--azul-claro);
-      border-color: var(--granate);
-    }
-
-    .hero-cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 2rem;
-      min-height: 50px;
-      padding: 16px 28px;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      text-decoration: none;
-      font-weight: 700;
-      transition: transform 180ms ease, background 180ms ease;
-      opacity: 0;
-      animation: fadeUp 0.7s 0.65s forwards;
-    }
-
-    .hero-cta:hover {
-      transform: translateY(-2px);
-      background: var(--granate-oscuro);
-    }
-
-    .hero-scroll {
-      position: absolute;
-      bottom: 1.8rem;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.68rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: rgba(122, 13, 42, 0.4);
-      opacity: 0;
-      animation: fadeUp 0.8s 1s  forwards;
-    }
-
-    .scroll-line {
-      width: 2px;
-      height: 48px;
-      background: linear-gradient(to bottom, var(--granate), transparent);
-      animation: scrollPulse 1s infinite;
-    }
-
-    /* COMBOS INDEX — compacto sin espacio inferior */
-
-    .collection-combos.hero-combos {
-    display: block;
-    width: 100%;
-    margin: 18px 0 0;
-    padding: 16px;
-    min-height: 0 !important;
-    height: auto !important;
-    align-self: start !important;
-    border-radius: 22px;
-    background: rgba(122, 13, 42, 0.055);
-    border: 1px solid rgba(122, 13, 42, 0.14);
-    }
-
-    .hero-combos-label {
-    display: block;
-    margin: 0 0 12px;
-    font-size: 0.62rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    font-weight: 700;
-    color: rgba(122, 13, 42, 0.58);
-    }
-
-    .hero-combos-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
-    }
-
-    .hero-combos-list2 {
-    display: grid;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-    gap: 10px;
-    }
-
-    .hero-combo-pill2 {
-    min-height: 78px;
-    padding: 12px 8px;
-    border-radius: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    background: rgba(255, 248, 236, 0.78);
-    border: 1px solid rgba(122, 13, 42, 0.13);
-    text-align: center;
-    text-decoration: none;
-    color: var(--granate);
-    }
-
-    .hero-combos-label2 {
-        margin-bottom: 15px;
-        font-size: 0.86rem;
-        letter-spacing: 0.16em;
-    }
-
-    .hero-combo-pill {
-    min-height: 78px;
-    padding: 12px 8px;
-    border-radius: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    background: rgba(255, 248, 236, 0.78);
-    border: 1px solid rgba(122, 13, 42, 0.13);
-    text-align: center;
-    text-decoration: none;
-    color: var(--granate);
-    }
-
-    .hero-combo-pill strong {
-    font-size: 0.78rem;
-    line-height: 1.1;
-    }
-
-    .hero-combo-pill span {
-    font-size: 0.9rem;
-    line-height: 1;
-    font-weight: 800;
-    color: var(--granate-suave);
-    }
-
-    @media (max-width: 680px) {
-    .collection-combos.hero-combos {
-        padding: 10px;
-        margin: -4px 0 24px;
-        border-radius: 18px;
-    }
-
-    .hero-combos-label {
-        margin-bottom: 9px;
-        font-size: 0.56rem;
-        letter-spacing: 0.16em;
-    }
-
-    .hero-combos-list {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 6px;
-    }
-
-    .hero-combo-pill {
-        min-height: 70px;
-        padding: 9px 4px;
-        border-radius: 13px;
-        gap: 5px;
-    }
-
-    .hero-combo-pill strong {
-        font-size: 0.62rem;
-        line-height: 1.05;
-    }
-
-    .hero-combo-pill span {
-        font-size: 0.72rem;
-    }
-    }
-    /* SECCIONES */
-
-    .section {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: clamp(72px, 9vw, 116px) 0;
-    }
-
-    .section-head {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
-      gap: 32px;
-      align-items: end;
-      margin-bottom: 34px;
-    }
-
-    .section-title {
-      margin: 0;
-      font-size: clamp(2.5rem, 5.8vw, 5rem);
-    }
-
-    .section-copy {
-      margin: 0;
-      color: rgba(122, 13, 42, 0.72);
-      font-size: 1rem;
-    }
-
-    /* COLECCIÓN */
-
-    .collection-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .collection-card {
-      min-height: 310px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 24px;
-      border-radius: var(--radio);
-      background: rgba(255, 248, 236, 0.42);
-      border: 1px solid var(--borde);
-      text-decoration: none;
-      box-shadow: 0 16px 42px rgba(77, 7, 25, 0.08);
-      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
-    }
-
-    .collection-card:hover,
-    .collection-card:focus-visible {
-      transform: translateY(-5px);
-      box-shadow: var(--sombra);
-      background: rgba(255, 248, 236, 0.62);
-      outline: none;
-    }
-
-    .collection-card.featured {
-      grid-row: span 2;
-      min-height: 638px;
-      background: var(--granate);
-      color: var(--azul-claro);
-    }
-
-    .collection-card.featured .card-meta,
-    .collection-card.featured p,
-    .collection-card.featured .card-link {
-      color: rgba(207, 224, 246, 0.78);
-    }
-
-    .card-meta {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      align-items: center;
-      color: rgba(122, 13, 42, 0.62);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .collection-card h3 {
-      margin: 44px 0 10px;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 400;
-      letter-spacing: -0.03em;
-      line-height: 0.96;
-    }
-
-    .collection-card:not(.featured) h3 {
-      font-size: clamp(1.65rem, 2.8vw, 2.35rem);
-    }
-
-    .collection-card p {
-      margin: 0;
-      max-width: 24ch;
-      color: rgba(122, 13, 42, 0.7);
-    }
-
-    .card-link {
-      display: inline-flex;
-      margin-top: 28px;
-      color: var(--granate-suave);
-      font-weight: 700;
-      font-size: 0.9rem;
-    }
-
-    /* NOSOTRAS */
-
-    .about-band {
-      background: var(--granate);
-      color: var(--azul-claro);
-    }
-
-    .about {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: clamp(70px, 9vw, 112px) 0;
-      display: grid;
-      grid-template-columns: minmax(0, 0.85fr) minmax(280px, 1fr);
-      gap: clamp(36px, 7vw, 92px);
-      align-items: start;
-    }
-
-    .about .eyebrow {
-      color: rgba(207, 224, 246, 0.58);
-    }
-
-    .about h2 {
-      margin: 0;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: clamp(2.6rem, 5.5vw, 5.4rem);
-      font-weight: 400;
-      letter-spacing: -0.04em;
-      line-height: 0.95;
-    }
-
-    .about-text {
-      display: grid;
-      gap: 18px;
-      color: rgba(207, 224, 246, 0.82);
-      font-size: 1.05rem;
-    }
-
-    .about-text p {
-      margin: 0;
-    }
-
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      margin-top: 34px;
-    }
-
-    .process-card {
-      padding: 24px;
-      border-radius: 24px;
-      border: 1px solid rgba(207, 224, 246, 0.2);
-      background: rgba(207, 224, 246, 0.06);
-    }
-
-    .process-card span {
-      display: inline-block;
-      margin-bottom: 32px;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 2rem;
-      line-height: 1;
-    }
-
-    .process-card h3 {
-      margin: 0 0 8px;
-      font-size: 1rem;
-      color: var(--azul-claro);
-    }
-
-    .process-card p {
-      margin: 0;
-      font-size: 0.92rem;
-      color: rgba(207, 224, 246, 0.66);
-    }
-
-    .team-photo {
-      margin-top: 3rem;
-      border-radius: 28px;
-      overflow: hidden;
-      border: 1px solid rgba(168, 200, 240, 0.22);
-      background: rgba(168, 200, 240, 0.06);
-    }
-
-    .team-photo img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 620px;
-      object-fit: cover;
-    }
-
-    .team-photo figcaption {
-      padding: 1rem 1.25rem;
-      color: rgba(168, 200, 240, 0.72);
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
-
-    /* CONTACTO */
-
-    .contact-section {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: clamp(72px, 9vw, 112px) 0;
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(300px, 0.7fr);
-      gap: 28px;
-      align-items: stretch;
-    }
-
-    .contact-panel {
-      padding: clamp(28px, 5vw, 48px);
-      border-radius: 34px;
-      background: rgba(122, 13, 42, 0.07);
-      border: 1px solid var(--borde);
-    }
-
-    .contact-title {
-      margin: 0;
-      font-size: clamp(2.6rem, 6vw, 5.2rem);
-    }
-
-    .contact-panel p {
-      margin: 18px 0 0;
-      color: rgba(122, 13, 42, 0.72);
-      max-width: 52ch;
-    }
-
-    .contact-actions {
-      display: grid;
-      gap: 14px;
-    }
-
-    .contact-card {
-      display: block;
-      padding: 22px;
-      border-radius: 24px;
-      background: var(--crema);
-      border: 1px solid var(--borde);
-      text-decoration: none;
-      transition: transform 180ms ease, box-shadow 180ms ease;
-    }
-
-    .contact-card:hover,
-    .contact-card:focus-visible {
-      transform: translateY(-3px);
-      box-shadow: 0 16px 44px rgba(77, 7, 25, 0.12);
-      outline: none;
-    }
-
-    .contact-label {
-      display: block;
-      margin-bottom: 8px;
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      opacity: 0.56;
-      font-weight: 700;
-    }
-
-    .contact-value {
-      display: block;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.55rem;
-      letter-spacing: -0.02em;
-      line-height: 1.05;
-    }
-
-    .contact-desc {
-      display: block;
-      margin-top: 12px;
-      color: rgba(122, 13, 42, 0.64);
-      font-size: 0.92rem;
-      line-height: 1.5;
-    }
-
-    /* FOOTER */
-
-    .site-footer {
-      border-top: 1px solid var(--borde);
-      padding: 28px 0;
-      background: rgba(255, 248, 236, 0.42);
-    }
-
-    .footer-inner {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      color: rgba(122, 13, 42, 0.62);
-      font-size: 0.86rem;
-    }
-
-    .footer-brand {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.1rem;
-      color: var(--granate);
-    }
-
-    /* ANIMACIONES */
-
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(18px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @keyframes scrollPulse {
-      0%, 100% {
-        opacity: 0.35;
-      }
-
-      50% {
-        opacity: 1;
-      }
-    }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 900px) {
-      .section-head,
-      .about,
-      .contact-section {
-        grid-template-columns: 1fr;
-      }
-
-      .collection-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .collection-card.featured {
-        grid-row: auto;
-        grid-column: span 2;
-        min-height: 360px;
-      }
-    }
-
-    @media (max-width: 680px) {
-      .nav {
-        padding: 14px 0;
-      }
-
-      .nav-links {
-        display: none;
-      }
-
-      .ig-link {
-        padding: 10px 12px;
-        font-size: 0;
-        gap: 0;
-      }
-
-      .ig-link .icon {
-        margin: 0;
-      }
-
-      .hero {
-        min-height: auto;
-        padding: 4.5rem 0 4rem;
-      }
-
-      .hero-logo {
-        width: min(240px, 68vw);
-        margin-bottom: 2rem;
-      }
-
-      .hero-title {
-        font-size: clamp(3rem, 16vw, 5rem);
-      }
-
-      .hero-scroll {
-        display: none;
-      }
-
-      .collection-grid,
-      .process-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .collection-card.featured {
-        grid-column: auto;
-      }
-
-      .collection-card {
-        min-height: 260px;
-      }
-
-      .contact-value {
-        font-size: 1.28rem;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="tienda.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <nav class="nav" aria-label="Navegación principal">
-      <a href="index.html" class="brand">Paso a Paso</a>
+      <a href="index.html" class="brand">paso a paso</a>
 
       <ul class="nav-links">
-        <li><a href="#coleccion">Colección</a></li>
-        <li><a href="#combos">Combos</a></li>
-        <li><a href="#nosotras">Nosotras</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="index.html#tienda">Tienda</a></li>
+        <li><a href="index.html#combos">Combos</a></li>
+        <li><a href="index.html#nosotras">Nosotras</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
       </ul>
 
-      <a href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener" class="ig-link" aria-label="Abrir Instagram de Paso a Paso">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
-        </svg>
-        @pasoapaso______
-      </a>
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener" aria-label="Instagram de Paso a Paso"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"/></svg></a>
+        <button class="order-btn" type="button" data-open-order>
+          <span class="order-label">Pedido</span><span class="order-count" data-order-count>0</span>
+        </button>
+      </div>
     </nav>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-logo">
-        <img src="logo.jpeg" alt="Paso a Paso logo" />
-      </div>
-
-      <p class="hero-kicker">Accesorios artesanales · Madrid</p>
-
-      <h1 id="hero-title" class="hero-title">
-        Hecho a mano,<br>
-        <em>paso a paso.</em>
-      </h1>
-
-      <p class="hero-sub">
-        Accesorios de crochet hechos por amigas para darle color, textura y personalidad a tu look.
-      </p>
-
-      <a href="#coleccion" class="hero-cta">
-        Ver colección
-      </a>
- 
-      <div class="hero-scroll" aria-hidden="true">
-        <div class="scroll-line"></div>
-      </div>
-    </section>
-
-
-
-
-
-
-    <div id="combos" class="collection-combos hero-combos" aria-label="Combos especiales">
-        <span class="hero-combos-label2">OFERTA FINAL DE VERANO!!</span>
-
-        <div class="hero-combos-list2">
-
-        <a class="hero-combo-pill2" href="collares.html">
-            <strong> Precio especial en toda la sección de collares</strong>
-            <span> 2 unidades por 15.00€</span>
-        </a>
-        </div>
-    </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- COLECCIÓN -->
-    <section id="coleccion" class="section" aria-labelledby="coleccion-title">
-    <div class="section-head">
-        <div>
-        <p class="eyebrow">Colección</p>
-        <h2 id="coleccion-title" class="section-title">Piezas <em>únicas.</em></h2>
-        </div>
-
-        <p class="section-copy">
-        Accesorios hechos con tiempo, color y pequeñas diferencias que hacen única cada pieza.
-        </p>
-    </div>
-
-    <div class="collection-grid">
-        <a class="collection-card featured" href="bolsos.html">
-        <span class="card-meta"><span>01</span><span>Best seller</span></span>
-        <span>
-            <h3>Bolsos de crochet</h3>
-            <p>Crochet ligero para diario, playa o mercado. Colores según disponibilidad.</p>
-            <span class="card-link">Ver bolsos →</span>
-        </span>
-        </a>
-
-        <a class="collection-card" href="cinturones.html">
-        <span class="card-meta"><span>02</span><span>Nuevo</span></span>
-        <span>
-            <h3>Cinturones</h3>
-            <p>Tricot con brillo y lentejuelas para dar fuerza a tus looks de verano.</p>
-            <span class="card-link">Ver cinturones →</span>
-        </span>
-        </a>
-
-        <a class="collection-card" href="collares.html">
-        <span class="card-meta"><span>03</span><span>Nuevo</span></span>
-        <span>
-            <h3>Collares</h3>
-            <p>Collares diferentes, coloridos y hechos para dar un toque especial al look.</p>
-            <span class="card-link">Ver collares →</span>
-        </span>
-        </a>
-
-        <a class="collection-card" href="gorros.html">
-        <span class="card-meta"><span>04</span><span>Invierno</span></span>
-        <span>
-            <h3>Gorros</h3>
-            <p>Lana suave, colores vivos y tallas cómodas para días fríos.</p>
-            <span class="card-link">Ver gorros →</span>
-        </span>
-        </a>
-
-        <a class="collection-card" href="bufandas.html">
-        <span class="card-meta"><span>05</span><span>Invierno</span></span>
-        <span>
-            <h3>Bufandas</h3>
-            <p>Bufandas tejidas con textura, abrigo y combinaciones de color.</p>
-            <span class="card-link">Ver bufandas →</span>
-        </span>
-        </a>
-
-        <a class="collection-card" href="mitones.html">
-        <span class="card-meta"><span>06</span><span>Invierno</span></span>
-        <span>
-            <h3>Mitones</h3>
-            <p>Para manos calentitas sin perder comodidad ni color.</p>
-            <span class="card-link">Ver mitones →</span>
-        </span>
-        </a>
-    </div>
-
-    <div id="combos" class="collection-combos hero-combos" aria-label="Combos especiales">
-        <span class="hero-combos-label">Combos especiales de invierno</span>
-
-        <div class="hero-combos-list">
-        <a class="hero-combo-pill" href="mailto:pasoapasoacc@gmail.com?subject=Consulta%20combo%20Mitones%20%2B%20Bufanda&body=Hola!%0D%0A%0D%0AMe%20interesa%20el%20combo%20Mitones%20%2B%20Bufanda.%20%C2%BFMe%20pod%C3%A9is%20decir%20colores%20disponibles%20y%20tiempo%20de%20preparaci%C3%B3n?%0D%0A%0D%0AGracias!">
-            <strong>Mitones + Bufanda</strong>
-            <span>32.90€</span>
-        </a>
-
-        <a class="hero-combo-pill" href="mailto:pasoapasoacc@gmail.com?subject=Consulta%20combo%20Bufanda%20%2B%20Gorro&body=Hola!%0D%0A%0D%0AMe%20interesa%20el%20combo%20Bufanda%20%2B%20Gorro.%20%C2%BFMe%20pod%C3%A9is%20decir%20colores%20disponibles%20y%20tiempo%20de%20preparaci%C3%B3n?%0D%0A%0D%0AGracias!">
-            <strong>Bufanda + Gorro</strong>
-            <span>24.90€</span>
-        </a>
-
-        <a class="hero-combo-pill" href="mailto:pasoapasoacc@gmail.com?subject=Consulta%20combo%20Mitones%20%2B%20Gorro&body=Hola!%0D%0A%0D%0AMe%20interesa%20el%20combo%20Mitones%20%2B%20Gorro.%20%C2%BFMe%20pod%C3%A9is%20decir%20colores%20disponibles%20y%20tiempo%20de%20preparaci%C3%B3n?%0D%0A%0D%0AGracias!">
-            <strong>Mitones + Gorro</strong>
-            <span>32.90€</span>
-        </a>
-        </div>
-    </div>
-
-  
-    </section>
-
-    <!-- NOSOTRAS -->
-    <section id="nosotras" class="about-band" aria-labelledby="nosotras-title">
-      <div class="about">
-        <div>
-          <p class="eyebrow">Nosotras</p>
-          <h2 id="nosotras-title">Una marca pequeña hecha entre amigas, sin prisa y con mucho color.</h2>
-        </div>
-
-        <div class="about-text">
-          <p>
-            Paso a Paso nace de juntarnos, probar combinaciones, deshacer puntos y volver a empezar hasta hacer piezas que nosotras mismas nos pondríamos.
-          </p>
-
-          <p>
-            No buscamos que todo salga idéntico. Nos gustan las pequeñas diferencias, los colores inesperados y que cada accesorio tenga algo suyo.
-          </p>
-
-          <div class="process-grid" aria-label="Cómo pedir">
-            <article class="process-card">
-              <span>01</span>
-              <h3>Elige la pieza</h3>
-              <p>Mira la colección y dinos cuál va contigo. Cada pieza se hace a mano, punto a punto, sin producción en masa y sin atajos.</p>
-            </article>
-
-            <article class="process-card">
-              <span>02</span>
-              <h3>Vemos colores</h3>
-              <p>Te contamos qué tonos hay disponibles y qué combinaciones podemos preparar. Nos gustan las paletas atrevidas, vibrantes y nada obvias.</p>
-            </article>
-
-            <article class="process-card">
-              <span>03</span>
-              <h3>La preparamos</h3>
-              <p>La hacemos con calma, en series pequeñas y con pequeñas diferencias. No hay dos iguales.</p>
-            </article>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-brand">
+            <img src="logo.webp" alt="Paso a Paso" width="1200" height="1600" fetchpriority="high" />
+          </h1>
+          <div>
+            <p class="hero-tagline">Hecho a mano, <em>paso a paso.</em></p>
+            <p class="lead">Accesorios con detalles que hacen única cada pieza.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#tienda">Ver la tienda <span class="arrow">→</span></a>
+              <a class="btn btn-ghost btn-new" href="balaclavas.html"><span class="new-dot" aria-hidden="true"></span>Nuevo: balaclavas</a>
+            </div>
           </div>
+        </div>
 
-          <figure class="team-photo">
-            <img src="foto-nosotras.jpeg" alt="Nosotras haciendo piezas de Paso a Paso" />
-            <figcaption>Hecho por nosotras! </figcaption>
-          </figure>
+        <div class="hero-visual">
+          <!-- Fotos de la carpeta favs: cambian solas cada 2 segundos. Para añadir una, copia una línea con data-src. -->
+          <div class="slideshow" data-slideshow>
+            <img class="is-active" src="favs/balaclava_abierto_peludo_azul5.webp" alt="Balaclavas Paso a Paso" />
+            <img data-src="favs/IMG_0465.webp" alt="Bolsos Paso a Paso" />
+            <img data-src="favs/20251123-142306425.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/brillo_azul.webp" alt="Cinturones Paso a Paso" />
+            <img data-src="favs/IMG_5058.webp" alt="Collares Paso a Paso" />
+            <img data-src="favs/IMG_4562.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/20251123-150059274.webp" alt="Mitones Paso a Paso" />
+            <img data-src="favs/balaclava_abierto_peludo_azul_verde_marron3.webp" alt="Balaclavas Paso a Paso" />
+            <img data-src="favs/IMG_4634.webp" alt="Bolsos Paso a Paso" />
+            <img data-src="favs/IMG_4513.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/brillo_azul2.webp" alt="Cinturones Paso a Paso" />
+            <img data-src="favs/IMG_5071.webp" alt="Collares Paso a Paso" />
+            <img data-src="favs/IMG_4648.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/IMG_8993.webp" alt="Mitones Paso a Paso" />
+            <img data-src="favs/balaclava_abierto_peludo_verde2.webp" alt="Balaclavas Paso a Paso" />
+            <img data-src="favs/IMG_6821.webp" alt="Bolsos Paso a Paso" />
+            <img data-src="favs/IMG_5855.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/brillo_plata.webp" alt="Cinturones Paso a Paso" />
+            <img data-src="favs/collar_terracota.webp" alt="Collares Paso a Paso" />
+            <img data-src="favs/IMG_6801.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/balaclava_abierto_rayas_rosa1.webp" alt="Balaclavas Paso a Paso" />
+            <img data-src="favs/IMG_6824.webp" alt="Bolsos Paso a Paso" />
+            <img data-src="favs/IMG_6104.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/brillo_plata3.webp" alt="Cinturones Paso a Paso" />
+            <img data-src="favs/flor-granate-detalle.webp" alt="Collares Paso a Paso" />
+            <img data-src="favs/IMG_6802.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/balaclava_abierto_rayas_rosa_azul.webp" alt="Balaclavas Paso a Paso" />
+            <img data-src="favs/IMG_6829.webp" alt="Bolsos Paso a Paso" />
+            <img data-src="favs/IMG_6771.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/disco_azul2.webp" alt="Cinturones Paso a Paso" />
+            <img data-src="favs/IMG_6806.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/IMG_6836.webp" alt="Bolsos Paso a Paso" />
+            <img data-src="favs/IMG_6810.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/disco_marron1.webp" alt="Cinturones Paso a Paso" />
+            <img data-src="favs/IMG_6811.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/IMG_6823.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/disco_rojo.webp" alt="Cinturones Paso a Paso" />
+            <img data-src="favs/IMG_6813.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/IMG_6826.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/IMG_7300.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/IMG_7930.webp" alt="Bufandas Paso a Paso" />
+            <img data-src="favs/IMG_7456.webp" alt="Gorros Paso a Paso" />
+            <img data-src="favs/IMG_8883.webp" alt="Gorros Paso a Paso" />
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CONTACTO -->
-    <section id="contacto" class="contact-section" aria-labelledby="contacto-title">
-      <div class="contact-panel">
-        <p class="eyebrow">Contacto</p>
-        <h2 id="contacto-title" class="contact-title">¿Hacemos una pieza <em>para ti?</em></h2>
-        <p>
-          Escríbenos por Instagram con el modelo que te gusta. Te contamos disponibilidad, colores y tiempos de preparación.
-        </p>
+    <section id="tienda" class="section" aria-labelledby="tienda-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">La tienda</p>
+            <h2 id="tienda-title" class="title">Elige tu <em>pieza.</em></h2>
+          </div>
+          <p class="lead">Tú eliges modelo y color. Nosotras lo tejemos.</p>
+        </div>
+
+        <p class="group-label">Invierno</p>
+        <div class="tiles">
+        <a class="tile" href="balaclavas.html">
+          <img src="balaclavas/balaclava_abierto_peludo_azul5.webp" alt="" />
+          <span class="tile-tag">Nuevo</span>
+          <span class="tile-body">
+            <span><span class="tile-name">Balaclavas</span><span class="tile-price">25.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="gorros.html">
+          <img src="gorros/IMG_6813.webp" alt="" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Gorros</span><span class="tile-price">17.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="bufandas.html">
+          <img src="bufandas/IMG_6810.webp" alt="" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Bufandas</span><span class="tile-price">16.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="mitones.html">
+          <img src="mitones/IMG_6839.webp" alt="" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Mitones</span><span class="tile-price">19.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        </div>
+
+        <p class="group-label">Verano</p>
+        <div class="tiles is-three">
+        <a class="tile" href="bolsos.html">
+          <img src="bolsos/IMG_6815.webp" alt="" loading="lazy" decoding="async" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Bolsos</span><span class="tile-price">44.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="cinturones.html">
+          <img src="cinturones/brillo_plata3.webp" alt="" loading="lazy" decoding="async" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Cinturones</span><span class="tile-price">Desde 13.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="collares.html">
+          <img src="collares/IMG_5042.webp" alt="" loading="lazy" decoding="async" />
+          <span class="tile-tag">2 × 15 €</span>
+          <span class="tile-body">
+            <span><span class="tile-name">Collares</span><span class="tile-price">9.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        </div>
       </div>
+    </section>
 
-      <div class="contact-actions">
-        <a class="contact-card" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener">
-          <span class="contact-label">Instagram</span>
-          <span class="contact-value">@pasoapaso______</span>
-          <span class="contact-desc">Novedades, colores disponibles, piezas terminadas y un poco del proceso.</span>
-        </a>
+    <section id="combos" class="section section-tight section-flush" aria-labelledby="combos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Combos de invierno</p>
+            <h2 id="combos-title" class="title">Mejor <em>en pareja.</em></h2>
+          </div>
+        </div>
+      <div class="combos">
+        <article class="combo" data-product="Combo Mitones + Bufanda" data-price="32.90">
+          <div class="combo-head">
+            <span class="combo-name">Mitones + Bufanda</span>
+            <span class="combo-price">32.90 €</span>
+          </div>
+          <fieldset class="picker picker-sm" data-part="Mitones">
+            <legend>Mitones: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-mb-mitones" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Mitones Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-mb-mitones" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Mitones Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-mb-mitones" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Mitones Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-mb-mitones" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Mitones Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-mb-mitones" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Mitones Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-mb-mitones" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Mitones Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <fieldset class="picker picker-sm" data-part="Bufanda">
+            <legend>Bufanda: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-mb-bufanda" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Bufanda Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-mb-bufanda" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Bufanda Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-mb-bufanda" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Bufanda Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-mb-bufanda" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Bufanda Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-mb-bufanda" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Bufanda Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-mb-bufanda" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Bufanda Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <button class="btn btn-primary btn-block" type="button" data-add data-label="Añadir combo">Añadir combo</button>
+        </article>
+        <article class="combo" data-product="Combo Bufanda + Gorro" data-price="24.90">
+          <div class="combo-head">
+            <span class="combo-name">Bufanda + Gorro</span>
+            <span class="combo-price">24.90 €</span>
+          </div>
+          <fieldset class="picker picker-sm" data-part="Bufanda">
+            <legend>Bufanda: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-bg-bufanda" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Bufanda Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-bg-bufanda" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Bufanda Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-bg-bufanda" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Bufanda Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-bg-bufanda" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Bufanda Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-bg-bufanda" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Bufanda Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-bg-bufanda" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Bufanda Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <fieldset class="picker picker-sm" data-part="Gorro">
+            <legend>Gorro: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-bg-gorro" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Gorro Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-bg-gorro" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Gorro Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-bg-gorro" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Gorro Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-bg-gorro" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Gorro Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-bg-gorro" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Gorro Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-bg-gorro" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Gorro Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <button class="btn btn-primary btn-block" type="button" data-add data-label="Añadir combo">Añadir combo</button>
+        </article>
+        <article class="combo" data-product="Combo Mitones + Gorro" data-price="32.90">
+          <div class="combo-head">
+            <span class="combo-name">Mitones + Gorro</span>
+            <span class="combo-price">32.90 €</span>
+          </div>
+          <fieldset class="picker picker-sm" data-part="Mitones">
+            <legend>Mitones: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-mg-mitones" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Mitones Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-mg-mitones" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Mitones Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-mg-mitones" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Mitones Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-mg-mitones" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Mitones Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-mg-mitones" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Mitones Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-mg-mitones" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Mitones Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <fieldset class="picker picker-sm" data-part="Gorro">
+            <legend>Gorro: <span class="picker-value">elige color</span></legend>
+            <div class="swatches">
+                <label class="swatch-option" title="Azul"><input type="radio" name="combo-mg-gorro" value="azul" data-label="Azul" /><span class="swatch duo" style="--c1:#2f63d6;--c2:#a8e6ef"></span><span class="sr-only">Gorro Azul</span></label>
+                <label class="swatch-option" title="Verde"><input type="radio" name="combo-mg-gorro" value="verde" data-label="Verde" /><span class="swatch duo" style="--c1:#5e9a4a;--c2:#b9e3a3"></span><span class="sr-only">Gorro Verde</span></label>
+                <label class="swatch-option" title="Amarillo"><input type="radio" name="combo-mg-gorro" value="amarillo" data-label="Amarillo" /><span class="swatch duo" style="--c1:#f5d443;--c2:#fffaf0"></span><span class="sr-only">Gorro Amarillo</span></label>
+                <label class="swatch-option" title="Morado"><input type="radio" name="combo-mg-gorro" value="morado" data-label="Morado" /><span class="swatch duo" style="--c1:#a679d6;--c2:#4a1d52"></span><span class="sr-only">Gorro Morado</span></label>
+                <label class="swatch-option" title="Rosa"><input type="radio" name="combo-mg-gorro" value="rosa" data-label="Rosa" /><span class="swatch duo" style="--c1:#f2a6c2;--c2:#fffaf0"></span><span class="sr-only">Gorro Rosa</span></label>
+                <label class="swatch-option" title="Marrón"><input type="radio" name="combo-mg-gorro" value="marron" data-label="Marrón" /><span class="swatch duo" style="--c1:#8a5a3b;--c2:#cfa982"></span><span class="sr-only">Gorro Marrón</span></label>
+            </div>
+            <p class="picker-error" role="alert" hidden>Elige el color.</p>
+          </fieldset>
+          <button class="btn btn-primary btn-block" type="button" data-add data-label="Añadir combo">Añadir combo</button>
+        </article>
+      </div>
+      </div>
+    </section>
 
-        <a class="contact-card" href="mailto:pasoapasoacc@gmail.com">
-          <span class="contact-label">Email</span>
-          <span class="contact-value">pasoapasoacc@gmail.com</span>
-          <span class="contact-desc">Para pedidos, dudas o colaboraciones.</span>
-        </a>
+    <section id="nosotras" class="section" aria-labelledby="nosotras-title">
+      <div class="wrap about">
+        <figure class="about-photo">
+          <img src="foto-nosotras.webp" alt="Las cuatro amigas de Paso a Paso" loading="lazy" decoding="async" />
+        </figure>
+        <div class="about-text">
+          <p class="eyebrow">Nosotras</p>
+          <h2 id="nosotras-title" class="title">Amigas, agujas y <em>mucho color.</em></h2>
+          <p>Había piezas que nos encantaban y una idea que nos rondaba: «¿Y si las hacemos nosotras?». Así nació Paso a Paso, con ganas de crear accesorios que queríamos llevar y compartirlos contigo.</p>
+          <ol class="steps" aria-label="Cómo pedir">
+            <li>Elige pieza y color<small>Añádela a tu pedido.</small></li>
+            <li>Escríbenos<small>Te dejamos el email listo para enviar.</small></li>
+            <li>La tejemos para ti<small>A mano y con calma.</small></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="cta-band" aria-labelledby="contacto-title">
+      <div class="cta-inner">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title" class="title">¿Hacemos una pieza <em>para ti?</em></h2>
+          <p class="cta-text">Escríbenos por Instagram con el modelo que te gusta. Te contamos disponibilidad, colores y tiempos de preparación.</p>
+        </div>
+        <div class="contact-cards">
+          <a class="contact-card" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener">
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">@pasoapaso______</span>
+            <span class="contact-desc">Novedades, colores disponibles, piezas terminadas y un poco del proceso.</span>
+          </a>
+          <a class="contact-card" href="mailto:pasoapasoacc@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">pasoapasoacc@gmail.com</span>
+            <span class="contact-desc">Para pedidos, dudas o colaboraciones.</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span class="footer-brand">Paso a Paso</span>
-      <span>Accesorios hechos a mano · Desde 2025</span>
+      <a href="index.html" class="brand">paso a paso</a>
+      <ul class="footer-links"><li><a href="balaclavas.html">Balaclavas</a></li><li><a href="gorros.html">Gorros</a></li><li><a href="bufandas.html">Bufandas</a></li><li><a href="mitones.html">Mitones</a></li><li><a href="bolsos.html">Bolsos</a></li><li><a href="cinturones.html">Cinturones</a></li><li><a href="collares.html">Collares</a></li></ul>
+      <span>Tejido a mano en Madrid · Desde 2025</span>
     </div>
   </footer>
 </body>

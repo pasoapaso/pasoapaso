@@ -3,821 +3,193 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Collares hechos a mano - Paso a Paso</title>
-  <meta name="description" content="Collares hechos a mano por Paso a Paso. Piezas coloridas, distintas y faciles de llevar." />
+  <title>Collares hechos a mano · Paso a Paso</title>
+  <meta name="description" content="Collares de cuentas y flores hechos a mano. 9.90 €. Oferta final de verano: 2 collares por 15 €." />
+  <meta name="theme-color" content="#9ccbff" />
+  <link rel="icon" href="logo.webp" type="image/webp" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700&display=swap" rel="stylesheet" />
-
-  <style>
-    :root {
-      --azul: #9CCEFF;
-      --azul-claro: #cfe0f6;
-      --granate: #7a0d2a;
-      --granate-oscuro: #4d0719;
-      --granate-suave: #c86c83;
-      --crema: #fff8ec;
-      --borde: rgba(122, 13, 42, 0.18);
-      --sombra: 0 24px 70px rgba(77, 7, 25, 0.16);
-      --radio: 28px;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at top left, rgba(255,248,236,0.42), transparent 34rem),
-        linear-gradient(180deg, var(--azul) 0%, #9CCEFF 38%, var(--crema) 100%);
-      color: var(--granate);
-      font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    img { display: block; max-width: 100%; }
-    a { color: inherit; }
-    button { font: inherit; }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: #9CCEFF;
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--borde);
-    }
-
-    .nav {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 18px 0;
-    }
-
-    .brand {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.25rem;
-      text-decoration: none;
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      font-size: 0.82rem;
-      letter-spacing: 0.04em;
-      opacity: 0.72;
-      transition: opacity 180ms ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible { opacity: 1; }
-
-    .ig-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      text-decoration: none;
-      font-size: 0.78rem;
-      font-weight: 700;
-      line-height: 1;
-      transition: transform 180ms ease, background 180ms ease;
-    }
-
-    .ig-link:hover {
-      transform: translateY(-2px);
-      background: var(--granate-oscuro);
-    }
-
-    .icon { width: 16px; height: 16px; flex: 0 0 auto; }
-
-    .saved-nav {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 28px;
-      height: 22px;
-      margin-left: 6px;
-      padding: 0 8px;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0;
-    }
-
-    main { position: relative; }
-
-    .page-hero {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: clamp(58px, 8vw, 94px) 0 clamp(42px, 6vw, 76px);
-      display: grid;
-      grid-template-columns: minmax(0, 0.95fr) minmax(280px, 0.55fr);
-      gap: clamp(32px, 6vw, 74px);
-      align-items: end;
-    }
-
-    .back-link {
-      display: inline-flex;
-      margin-bottom: 22px;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: rgba(122, 13, 42, 0.68);
-    }
-
-    .back-link:hover { color: var(--granate); }
-
-    .eyebrow {
-      margin: 0 0 16px;
-      font-size: 0.73rem;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      font-weight: 700;
-      opacity: 0.64;
-    }
-
-    .page-title,
-    .section-title,
-    .cta-title {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-weight: 400;
-      letter-spacing: -0.04em;
-      line-height: 0.95;
-    }
-
-    .page-title {
-      max-width: 760px;
-      margin: 0;
-      font-size: clamp(3.3rem, 8vw, 7.4rem);
-    }
-
-    .page-title em,
-    .section-title em,
-    .cta-title em {
-      font-style: italic;
-      color: var(--granate-suave);
-    }
-
-    .cta-title em.cta-highlight { color: var(--azul); }
-
-    .page-copy {
-      max-width: 620px;
-      margin: 24px 0 0;
-      font-size: clamp(1rem, 1.45vw, 1.18rem);
-      color: rgba(122, 13, 42, 0.74);
-    }
-
-    .page-note {
-      padding: 26px;
-      border-radius: var(--radio);
-      border: 1px solid var(--borde);
-      background: rgba(255, 248, 236, 0.36);
-      box-shadow: 0 16px 42px rgba(77, 7, 25, 0.08);
-    }
-
-    .page-note strong { display: block; margin-bottom: 10px; font-size: 1rem; }
-    .page-note p { margin: 0; color: rgba(122, 13, 42, 0.68); font-size: 0.95rem; }
-
-    .section,
-    .products-section,
-    .saved-section {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 0 0 clamp(72px, 9vw, 112px);
-    }
-
-    .section-head,
-    .products-head {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
-      gap: 32px;
-      align-items: end;
-      margin-bottom: 28px;
-    }
-
-    .section-title { margin: 0; font-size: clamp(2.2rem, 5vw, 4.4rem); }
-    .section-copy, .products-tip { margin: 0; color: rgba(122, 13, 42, 0.68); font-size: 1rem; }
-
-    .featured-carousel {
-      position: relative;
-      overflow: hidden;
-      border-radius: 34px;
-      border: 1px solid var(--borde);
-      box-shadow: var(--sombra);
-      background: rgba(255, 248, 236, 0.38);
-      aspect-ratio: 16 / 9;
-    }
-
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-      margin-top: 40px;
-    }
-
-    .product-card {
-      display: flex;
-      min-height: 100%;
-      flex-direction: column;
-      overflow: hidden;
-      border-radius: var(--radio);
-      background: rgba(255, 248, 236, 0.46);
-      border: 1px solid var(--borde);
-      box-shadow: 0 16px 42px rgba(77, 7, 25, 0.08);
-      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
-    }
-
-    .product-card:hover {
-      transform: translateY(-5px);
-      box-shadow: var(--sombra);
-      background: rgba(255, 248, 236, 0.62);
-    }
-
-    .product-carousel {
-      position: relative;
-      aspect-ratio: 4 / 5;
-      overflow: hidden;
-      background: rgba(122, 13, 42, 0.06);
-      border-bottom: 1px solid var(--borde);
-    }
-
-    .carousel-track,
-    .carousel-slide { width: 100%; height: 100%; }
-    .carousel-slide { display: none; }
-    .carousel-slide.is-active { display: block; }
-
-    .carousel-slide img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .carousel-btn {
-      position: absolute;
-      top: 50%;
-      z-index: 3;
-      transform: translateY(-50%);
-      width: 42px;
-      height: 42px;
-      border: 1px solid rgba(122, 13, 42, 0.22);
-      border-radius: 50%;
-      background: rgba(255, 248, 236, 0.82);
-      color: var(--granate);
-      font-size: 2rem;
-      line-height: 1;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      transition: transform 180ms ease, background 180ms ease;
-    }
-
-    .carousel-btn:hover {
-      background: var(--crema);
-      transform: translateY(-50%) scale(1.05);
-    }
-
-    .carousel-prev { left: 14px; }
-    .carousel-next { right: 14px; }
-
-    .carousel-count {
-      position: absolute;
-      right: 14px;
-      bottom: 14px;
-      z-index: 3;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: rgba(122, 13, 42, 0.88);
-      color: var(--azul-claro);
-      font-size: 0.72rem;
-      font-weight: 700;
-    }
-
-    .product-info {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      padding: 24px;
-    }
-
-    .product-kicker {
-      margin: 0 0 8px;
-      font-size: 0.72rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: rgba(122, 13, 42, 0.58);
-    }
-
-    .product-info h3 {
-      margin: 0 0 12px;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 0.95;
-      font-weight: 400;
-      letter-spacing: -0.03em;
-      color: var(--granate);
-    }
-
-    .product-info p { margin: 0; color: rgba(122, 13, 42, 0.72); }
-
-    .product-actions {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-top: auto;
-      padding-top: 22px;
-    }
-
-    .product-price {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--granate);
-      white-space: nowrap;
-    }
-
-    .product-actions .product-link {
-      margin-top: 0;
-    }
-
-    .product-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: fit-content;
-      margin-top: 0;
-      padding: 10px 14px;
-      border: 0;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      font-weight: 700;
-      font-size: 0.84rem;
-      text-decoration: none;
-      cursor: pointer;
-      transition: background 180ms ease, transform 180ms ease;
-    }
-
-    .product-link:hover { background: var(--granate-oscuro); transform: translateY(-2px); }
-    .product-link.is-saved { background: var(--granate-oscuro); }
-
-    .saved-panel {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(300px, 0.7fr);
-      gap: 28px;
-      align-items: start;
-      padding: clamp(28px, 5vw, 48px);
-      border-radius: 34px;
-      background: rgba(122, 13, 42, 0.07);
-      border: 1px solid var(--borde);
-    }
-
-    .saved-copy { max-width: 56ch; margin: 18px 0 0; color: rgba(122, 13, 42, 0.72); }
-
-    .saved-box {
-      padding: 22px;
-      border-radius: 24px;
-      background: rgba(255, 248, 236, 0.52);
-      border: 1px solid var(--borde);
-    }
-
-    .saved-empty { color: rgba(122, 13, 42, 0.58); font-size: 0.95rem; }
-
-    .saved-list {
-      display: grid;
-      gap: 10px;
-      list-style: none;
-      padding: 0;
-      margin: 0 0 20px;
-    }
-
-    .saved-list:empty { margin: 0; }
-
-    .saved-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 14px;
-      border-radius: 16px;
-      background: rgba(255, 248, 236, 0.72);
-      border: 1px solid rgba(122, 13, 42, 0.14);
-      color: var(--granate);
-      font-weight: 700;
-    }
-
-    .saved-remove {
-      border: 0;
-      background: transparent;
-      color: rgba(122, 13, 42, 0.58);
-      cursor: pointer;
-      font-size: 0.82rem;
-      font-weight: 700;
-    }
-
-    .saved-remove:hover { color: var(--granate); text-decoration: underline; }
-
-    .order-form {
-      display: grid;
-      gap: 14px;
-      margin-top: 20px;
-    }
-
-    .order-form label {
-      display: grid;
-      gap: 7px;
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: rgba(122, 13, 42, 0.62);
-    }
-
-    .order-form input {
-      width: 100%;
-      min-height: 46px;
-      border: 1px solid rgba(122, 13, 42, 0.22);
-      border-radius: 999px;
-      padding: 0 16px;
-      background: rgba(255, 248, 236, 0.8);
-      color: var(--granate);
-      font: inherit;
-      outline: none;
-    }
-
-    .order-form input:focus { border-color: var(--granate); }
-
-    .order-button {
-      min-height: 48px;
-      border: 0;
-      border-radius: 999px;
-      background: var(--granate);
-      color: var(--azul-claro);
-      font: inherit;
-      font-weight: 700;
-      cursor: pointer;
-      transition: transform 180ms ease, background 180ms ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    .order-button:hover { transform: translateY(-2px); background: var(--granate-oscuro); }
-
-    .email-preview {
-      margin-top: 20px;
-      padding: 18px;
-      border-radius: 20px;
-      background: rgba(255, 248, 236, 0.76);
-      border: 1px solid rgba(122, 13, 42, 0.16);
-    }
-
-    .email-preview-title {
-      margin: 0 0 12px;
-      font-weight: 700;
-      color: var(--granate);
-    }
-
-    .email-preview pre {
-      margin: 0;
-      white-space: pre-wrap;
-      font: inherit;
-      color: rgba(122, 13, 42, 0.72);
-      background: rgba(156, 206, 255, 0.22);
-      border-radius: 16px;
-      padding: 14px;
-    }
-
-    .email-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .order-link { text-decoration: none; }
-
-    .order-button-secondary {
-      background: rgba(122, 13, 42, 0.12);
-      color: var(--granate);
-    }
-
-    .order-button-secondary:hover { background: rgba(122, 13, 42, 0.18); }
-
-    .cta-band { background: var(--granate); color: var(--azul-claro); }
-
-    .cta-inner {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: clamp(58px, 8vw, 96px) 0;
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
-      gap: 32px;
-      align-items: center;
-    }
-
-    .cta-title { margin: 0; font-size: clamp(2.6rem, 6vw, 5.2rem); }
-    .cta-text { margin: 18px 0 0; color: rgba(207, 224, 246, 0.72); max-width: 52ch; }
-    .cta-actions { display: grid; gap: 12px; }
-
-    .cta-card {
-      display: block;
-      padding: 22px;
-      border-radius: 24px;
-      background: rgba(207, 224, 246, 0.08);
-      border: 1px solid rgba(207, 224, 246, 0.22);
-      text-decoration: none;
-      transition: transform 180ms ease, background 180ms ease;
-    }
-
-    .cta-card:hover { transform: translateY(-3px); background: rgba(207, 224, 246, 0.12); }
-
-    .cta-label {
-      display: block;
-      margin-bottom: 6px;
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      opacity: 0.66;
-      font-weight: 700;
-    }
-
-    .cta-value {
-      display: block;
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.55rem;
-      letter-spacing: -0.02em;
-      line-height: 1.05;
-    }
-
-    .site-footer {
-      border-top: 1px solid var(--borde);
-      padding: 28px 0;
-      background: rgba(255, 248, 236, 0.42);
-    }
-
-    .footer-inner {
-      width: min(1180px, calc(100% - 32px));
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      color: rgba(122, 13, 42, 0.62);
-      font-size: 0.86rem;
-    }
-
-    .footer-brand {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.1rem;
-      color: var(--granate);
-    }
-
-    @media (max-width: 980px) {
-      .page-hero,
-      .section-head,
-      .products-head,
-      .saved-panel,
-      .cta-inner { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 760px) {
-      .products-grid { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 680px) {
-      .nav { padding: 14px 0; }
-      .nav-links { display: none; }
-      .ig-link { padding: 10px 12px; font-size: 0; gap: 0; }
-      .ig-link .icon { margin: 0; }
-      .page-title { font-size: clamp(3rem, 15vw, 5rem); }
-      .product-link { width: 100%; }
-      .cta-value { font-size: 1.28rem; }
-      .email-actions { grid-template-columns: 1fr; }
-      .featured-carousel { aspect-ratio: 4 / 5; }
-    }
-
-    @media (max-width: 680px) {
-      .product-actions {
-        align-items: stretch;
-      }
-
-      .product-actions .product-link {
-        width: 100%;
-      }
-
-      .product-price {
-        padding-top: 10px;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="tienda.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
-    <nav class="nav" aria-label="Navegacion principal">
-      <a href="index.html" class="brand">Paso a Paso</a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="index.html" class="brand">paso a paso</a>
 
       <ul class="nav-links">
-        <li><a href="index.html#coleccion">Coleccion</a></li>
+        <li><a href="index.html#tienda">Tienda</a></li>
+        <li><a href="index.html#combos">Combos</a></li>
         <li><a href="index.html#nosotras">Nosotras</a></li>
-        <li><a href="#guardados">Guardados <span id="saved-count" class="saved-nav">0</span></a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
       </ul>
 
-      <a href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener" class="ig-link" aria-label="Abrir Instagram de Paso a Paso">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
-        </svg>
-        @pasoapaso______
-      </a>
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener" aria-label="Instagram de Paso a Paso"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"/></svg></a>
+        <button class="order-btn" type="button" data-open-order>
+          <span class="order-label">Pedido</span><span class="order-count" data-order-count>0</span>
+        </button>
+      </div>
     </nav>
   </header>
 
   <main>
     <section class="page-hero" aria-labelledby="page-title">
-      <div>
-        <a class="back-link" href="index.html#coleccion">← Volver a la coleccion</a>
-        <p class="eyebrow">Collares</p>
-        <h1 id="page-title" class="page-title">Collares con color <em>paso a paso.</em></h1>
-        <p class="page-copy">
-          Piezas hechas a mano con cuentas, flores, cordones y combinaciones alegres para dar un toque especial al look.
-        </p>
-      </div>
-
-    </section>
-
-   
-
-    <section class="products-section" aria-labelledby="products-title">
-      <div class="products-head">
-        <div>
-          <p class="eyebrow">Modelos</p>
-          <h2 id="products-title" class="section-title">Elige tu <em>collar.</em></h2>
+      <div class="page-hero-inner">
+        <a class="back" href="index.html#tienda">← Toda la tienda</a>
+        <div class="page-hero-center">
+          <p class="eyebrow">Verano</p>
+          <h1 id="page-title" class="display">Collares<em>.</em></h1>
+          <p class="lead">Cuentas, flores y cordones de colores. Pequeños, alegres y para todos los días.</p>
+          <div class="hero-palette" aria-hidden="true"><span class="swatch duo" style="--c1:#c8643c;--c2:#5d7d3a"></span><span class="swatch duo" style="--c1:#7a0d2a;--c2:#1b1b1b"></span><span class="swatch duo" style="--c1:#62b8e8;--c2:#f08a2c"></span><span class="swatch duo" style="--c1:#f08a2c;--c2:#f4cf3a"></span><span class="swatch duo" style="--c1:#62b8e8;--c2:#f4cf3a"></span></div>
+          <ul class="chips"><li>2 modelos</li></ul>
         </div>
-        <p class="products-tip">Puedes guardar las piezas que te interesen y despues preparar un correo con tu seleccion.</p>
-      </div>
-
-      <div class="products-grid">
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-              <div class="carousel-slide"><img src="collares/IMG_5122.JPG" alt="Detalle del collar Flor Terracota" /></div>
-              <div class="carousel-slide is-active"><img src="collares/IMG_5124.JPG" alt="Collar Flor Terracota puesto" /></div>            </div>
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">&#8249;</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">&#8250;</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Collar</p>
-            <h3>Collar Flor Terracota</h3>
-            <p>Cordon verde con cuentas y flor terracota. Tiene un aire natural, especial y muy facil de llevar.</p>
-            <div class="product-actions">
-              <strong class="product-price">9.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Collar Flor Terracota - 9.90 €">Guardar pieza</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-              <div class="carousel-slide"><img src="collares/WhatsApp Image 2026-09-03 at 17.08.04.jpeg" alt="Detalle del collar Flor Granate" /></div>
-              <div class="carousel-slide is-active"><img src="collares/WhatsApp Image 2026-09-03 at 17.08.02.jpeg" alt="Collar Flor Granate puesto" /></div>            </div>
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">&#8249;</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">&#8250;</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Collar</p>
-            <h3>Collar Flor Granate</h3>
-            <p>Cordon negro y flor granate. Tiene un caracter potente y especial pero sencillo.</p>
-            <div class="product-actions">
-              <strong class="product-price">9.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Collar Flor Granate - 9.90 €">Guardar pieza</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-carousel" data-carousel>
-            <div class="carousel-track">
-              <div class="carousel-slide is-active"><img src="collares/IMG_5054.JPG" alt="Collares de cuentas en azul, amarillo y naranja" /></div>
-              <div class="carousel-slide"><img src="collares/IMG_5042.JPG" alt="Collar de cuentas sobre madera" /></div>
-              <div class="carousel-slide"><img src="collares/IMG_5058.JPG" alt="Detalle de collar de cuentas azul-naranja" /></div>
-              <div class="carousel-slide"><img src="collares/IMG_5071.JPG" alt="Detalle de collar de cuentas naranja-amarillo" /></div>
-              <div class="carousel-slide"><img src="collares/IMG_5083.JPG" alt="Detalle de collar de cuentas azul-amarillo" /></div>
-            </div>
-            <button class="carousel-btn carousel-prev" type="button" data-carousel-prev aria-label="Imagen anterior">&#8249;</button>
-            <button class="carousel-btn carousel-next" type="button" data-carousel-next aria-label="Imagen siguiente">&#8250;</button>
-            <span class="carousel-count">1 / 3</span>
-          </div>
-
-          <div class="product-info">
-            <p class="product-kicker">Collar</p>
-            <h3>Collar Melones</h3>
-            <p>Cuentas azules, amarillas y/o naranjas con contraste claro. Un toque fresco, luminoso y diferente para verano. ¡Pídenos la combinación que más te guste!</p>
-            <div class="product-actions">
-              <strong class="product-price">9.90 €</strong>
-              <button class="product-link product-save" type="button" data-product="Collar Melones - 9.90 €">Guardar pieza</button>
-            </div>
-          </div>
-        </article>
-
-        
-
+        <p class="offer"><span><small>Fin de verano</small><strong>2 × 15 €</strong><small>en collares</small></span></p>
       </div>
     </section>
 
-    <section id="guardados" class="saved-section" aria-labelledby="saved-title">
-      <div class="saved-panel">
-        <div>
-          <p class="eyebrow">Tus guardados</p>
-          <h2 id="saved-title" class="section-title">Piezas que te <em>gustan.</em></h2>
-          <p class="saved-copy">
-            Guarda los collares que te interesan y mandanos un correo con tu seleccion. No es una compra automatica: te responderemos con disponibilidad y precio.
-          </p>
+    <section class="section" aria-label="Productos">
+      <div class="wrap">
+      <article id="flor" class="product" data-product="Collar Flor" data-price="9.90">
+        <div class="gallery">
+          <div class="gallery-main">
+            <img src="collares/IMG_5124.webp" alt="Collar Flor · Terracota" data-color="terracota" />
+            <img src="collares/collar_terracota.webp" alt="Collar Flor · Terracota" data-color="terracota" loading="lazy" decoding="async" />
+            <img src="collares/IMG_5122.webp" alt="Collar Flor · Terracota" data-color="terracota" loading="lazy" decoding="async" />
+            <img src="collares/flor-granate-puesto.webp" alt="Collar Flor · Granate" data-color="granate" loading="lazy" decoding="async" />
+            <img src="collares/flor-granate-detalle.webp" alt="Collar Flor · Granate" data-color="granate" loading="lazy" decoding="async" />
+            <button class="gallery-btn gallery-prev" type="button" aria-label="Foto anterior">‹</button>
+            <button class="gallery-btn gallery-next" type="button" aria-label="Foto siguiente">›</button>
+            <span class="gallery-caption" hidden></span>
+            <span class="gallery-count"></span>
+          </div>
+          <div class="gallery-dots"></div>
         </div>
 
-        <div class="saved-box">
-          <div id="saved-empty" class="saved-empty">Todavia no has guardado ningun collar.</div>
-          <ul id="saved-list" class="saved-list" aria-label="Collares guardados"></ul>
+        <div class="product-info">
+          <p class="product-kicker">Cordón y flor</p>
+          <h2 class="product-name">Collar Flor</h2>
+          <p class="product-price">9.90 €</p>
+          <p class="product-desc">Cordón fino y una flor que lo dice todo. Natural, especial y facilísimo de llevar.</p>
 
-          <form id="order-form" class="order-form">
-            <label>
-              Tu nombre
-              <input type="text" id="customer-name" name="name" placeholder="Ej. Paula" required />
-            </label>
-
-            <label>
-              Tu email
-              <input type="email" id="customer-email" name="email" placeholder="Ej. paula@email.com" required />
-            </label>
-
-            <button class="order-button" type="submit">Preparar email de pedido</button>
-          </form>
-
-          <div id="email-preview" class="email-preview" hidden>
-            <p class="email-preview-title">Email preparado</p>
-            <pre id="email-body-preview"></pre>
-
-            <div class="email-actions">
-              <a id="open-email-link" class="order-button order-link" href="#">Enviar</a>
-              <button id="copy-email-button" class="order-button order-button-secondary" type="button">Copiar</button>
+          <fieldset class="picker">
+            <legend>Color: <span class="picker-value">elige uno</span></legend>
+          <div class="picker-group">
+            <div class="swatches">
+              <label class="swatch-option" title="Terracota"><input type="radio" name="color-collares-flor" value="terracota" data-label="Terracota" /><span class="swatch duo" style="--c1:#c8643c;--c2:#5d7d3a"></span><span class="sr-only">Terracota</span></label>
+              <label class="swatch-option" title="Granate"><input type="radio" name="color-collares-flor" value="granate" data-label="Granate" /><span class="swatch duo" style="--c1:#7a0d2a;--c2:#1b1b1b"></span><span class="sr-only">Granate</span></label>
             </div>
           </div>
+            <p class="photo-note" data-photo-note role="status" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Aún no tenemos foto de este color. ¡Pídenosla y te la enseñamos!</span></p>
+            <p class="picker-error" role="alert" hidden>Elige un color para añadirlo a tu pedido.</p>
+          </fieldset>
+
+          <div class="product-buy">
+            <button class="btn btn-primary btn-block" type="button" data-add>Añadir al pedido <span class="arrow">→</span></button>
+          </div>
+          <ul class="product-notes"><li>Hecho a mano</li><li>Piezas únicas</li><li>Sin pago online: te confirmamos por email</li></ul>
+        </div>
+      </article>
+
+      <article id="melones" class="product" data-product="Collar Melones" data-price="9.90">
+        <div class="gallery">
+          <div class="gallery-main">
+            <img src="collares/IMG_5054.webp" alt="Collar Melones" data-color="azul-naranja naranja-amarillo azul-amarillo" />
+            <img src="collares/IMG_5042.webp" alt="Collar Melones" loading="lazy" decoding="async" />
+            <img src="collares/collar_melones.webp" alt="Collar Melones · Azul y naranja" data-color="azul-naranja" loading="lazy" decoding="async" />
+            <img src="collares/IMG_5058.webp" alt="Collar Melones · Azul y naranja" data-color="azul-naranja" loading="lazy" decoding="async" />
+            <img src="collares/IMG_5071.webp" alt="Collar Melones · Naranja y amarillo" data-color="naranja-amarillo" loading="lazy" decoding="async" />
+            <img src="collares/IMG_5083.webp" alt="Collar Melones · Azul y amarillo" data-color="azul-amarillo" loading="lazy" decoding="async" />
+            <button class="gallery-btn gallery-prev" type="button" aria-label="Foto anterior">‹</button>
+            <button class="gallery-btn gallery-next" type="button" aria-label="Foto siguiente">›</button>
+            <span class="gallery-caption" hidden></span>
+            <span class="gallery-count"></span>
+          </div>
+          <div class="gallery-dots"></div>
+        </div>
+
+        <div class="product-info">
+          <p class="product-kicker">Cuentas de colores</p>
+          <h2 class="product-name">Collar Melones</h2>
+          <p class="product-price">9.90 €</p>
+          <p class="product-desc">Cuentas de colores con contraste claro. Fresco, luminoso y con sabor a verano.</p>
+
+          <fieldset class="picker">
+            <legend>Color: <span class="picker-value">elige uno</span></legend>
+          <div class="picker-group">
+            <div class="swatches">
+              <label class="swatch-option" title="Azul y naranja"><input type="radio" name="color-collares-melones" value="azul-naranja" data-label="Azul y naranja" /><span class="swatch duo" style="--c1:#62b8e8;--c2:#f08a2c"></span><span class="sr-only">Azul y naranja</span></label>
+              <label class="swatch-option" title="Naranja y amarillo"><input type="radio" name="color-collares-melones" value="naranja-amarillo" data-label="Naranja y amarillo" /><span class="swatch duo" style="--c1:#f08a2c;--c2:#f4cf3a"></span><span class="sr-only">Naranja y amarillo</span></label>
+              <label class="swatch-option" title="Azul y amarillo"><input type="radio" name="color-collares-melones" value="azul-amarillo" data-label="Azul y amarillo" /><span class="swatch duo" style="--c1:#62b8e8;--c2:#f4cf3a"></span><span class="sr-only">Azul y amarillo</span></label>
+            </div>
+          </div>
+            <p class="photo-note" data-photo-note role="status" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Aún no tenemos foto de este color. ¡Pídenosla y te la enseñamos!</span></p>
+            <p class="picker-error" role="alert" hidden>Elige un color para añadirlo a tu pedido.</p>
+          </fieldset>
+
+          <div class="product-buy">
+            <button class="btn btn-primary btn-block" type="button" data-add>Añadir al pedido <span class="arrow">→</span></button>
+          </div>
+          <ul class="product-notes"><li>Hecho a mano</li><li>Piezas únicas</li><li>Sin pago online: te confirmamos por email</li></ul>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="section section-tight" aria-labelledby="cross-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="cross-title" class="title">Completa <em>el look.</em></h2>
+        </div>
+        <div class="tiles is-three">
+        <a class="tile" href="bolsos.html">
+          <img src="bolsos/IMG_6815.webp" alt="" loading="lazy" decoding="async" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Bolsos</span><span class="tile-price">44.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="cinturones.html">
+          <img src="cinturones/brillo_plata3.webp" alt="" loading="lazy" decoding="async" />
+          
+          <span class="tile-body">
+            <span><span class="tile-name">Cinturones</span><span class="tile-price">Desde 13.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <a class="tile" href="balaclavas.html">
+          <img src="balaclavas/balaclava_abierto_peludo_azul5.webp" alt="" loading="lazy" decoding="async" />
+          <span class="tile-tag">Nuevo</span>
+          <span class="tile-body">
+            <span><span class="tile-name">Balaclavas</span><span class="tile-price">25.90 €</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
         </div>
       </div>
     </section>
 
-    <section class="cta-band" aria-labelledby="cta-title">
+    <section id="contacto" class="cta-band" aria-labelledby="contacto-title">
       <div class="cta-inner">
         <div>
-          <p class="eyebrow">Pedidos</p>
-          <h2 id="cta-title" class="cta-title">Te hacemos un collar <em class="cta-highlight">con tu color.</em></h2>
-          <p class="cta-text">Guarda tus favoritos o escribenos directamente. Te contamos disponibilidad, combinaciones y tiempo de preparacion.</p>
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title" class="title">¿Hacemos una pieza <em>para ti?</em></h2>
+          <p class="cta-text">Escríbenos por Instagram con el modelo que te gusta. Te contamos disponibilidad, colores y tiempos de preparación.</p>
         </div>
-
-        <div class="cta-actions">
-          <a class="cta-card" href="#guardados">
-            <span class="cta-label">Seleccion</span>
-            <span class="cta-value">Ver guardados</span>
+        <div class="contact-cards">
+          <a class="contact-card" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener">
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">@pasoapaso______</span>
+            <span class="contact-desc">Novedades, colores disponibles, piezas terminadas y un poco del proceso.</span>
           </a>
-
-          <a class="cta-card" href="https://www.instagram.com/pasoapaso______/" target="_blank" rel="noopener">
-            <span class="cta-label">Instagram</span>
-            <span class="cta-value">@pasoapaso______</span>
+          <a class="contact-card" href="mailto:pasoapasoacc@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">pasoapasoacc@gmail.com</span>
+            <span class="contact-desc">Para pedidos, dudas o colaboraciones.</span>
           </a>
         </div>
       </div>
@@ -826,153 +198,10 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span class="footer-brand">Paso a Paso</span>
-      <span>Accesorios hechos a mano - Series pequenas - No hay dos iguales</span>
+      <a href="index.html" class="brand">paso a paso</a>
+      <ul class="footer-links"><li><a href="balaclavas.html">Balaclavas</a></li><li><a href="gorros.html">Gorros</a></li><li><a href="bufandas.html">Bufandas</a></li><li><a href="mitones.html">Mitones</a></li><li><a href="bolsos.html">Bolsos</a></li><li><a href="cinturones.html">Cinturones</a></li><li><a href="collares.html">Collares</a></li></ul>
+      <span>Tejido a mano en Madrid · Desde 2025</span>
     </div>
   </footer>
-
-  <script>
-    document.querySelectorAll('[data-carousel]').forEach((carousel) => {
-      const slides = Array.from(carousel.querySelectorAll('.carousel-slide'));
-      const prev = carousel.querySelector('[data-carousel-prev]');
-      const next = carousel.querySelector('[data-carousel-next]');
-      const count = carousel.querySelector('.carousel-count');
-      let current = 0;
-
-      function showSlide(index) {
-        current = (index + slides.length) % slides.length;
-        slides.forEach((slide, slideIndex) => {
-          slide.classList.toggle('is-active', slideIndex === current);
-        });
-        if (count) count.textContent = `${current + 1} / ${slides.length}`;
-      }
-
-      if (prev) prev.addEventListener('click', () => showSlide(current - 1));
-      if (next) next.addEventListener('click', () => showSlide(current + 1));
-      showSlide(0);
-    });
-
-    const savedKey = 'pasoapaso-collares-guardados';
-    const saveButtons = Array.from(document.querySelectorAll('.product-save'));
-    const savedList = document.getElementById('saved-list');
-    const savedEmpty = document.getElementById('saved-empty');
-    const savedCount = document.getElementById('saved-count');
-    const orderForm = document.getElementById('order-form');
-    const emailPreview = document.getElementById('email-preview');
-    const emailBodyPreview = document.getElementById('email-body-preview');
-    const openEmailLink = document.getElementById('open-email-link');
-    const copyEmailButton = document.getElementById('copy-email-button');
-
-    function getSavedItems() {
-      try { return JSON.parse(localStorage.getItem(savedKey)) || []; }
-      catch (error) { return []; }
-    }
-
-    function setSavedItems(items) {
-      localStorage.setItem(savedKey, JSON.stringify(items));
-    }
-
-    function renderSavedItems() {
-      const items = getSavedItems();
-      if (savedList) savedList.innerHTML = '';
-      if (savedCount) savedCount.textContent = items.length;
-      if (savedEmpty) savedEmpty.style.display = items.length === 0 ? 'block' : 'none';
-
-      if (savedList) {
-        items.forEach((item) => {
-          const li = document.createElement('li');
-          li.className = 'saved-item';
-          const name = document.createElement('span');
-          name.textContent = item;
-          const remove = document.createElement('button');
-          remove.type = 'button';
-          remove.className = 'saved-remove';
-          remove.textContent = 'Quitar';
-          remove.addEventListener('click', () => {
-            setSavedItems(getSavedItems().filter((savedItem) => savedItem !== item));
-            renderSavedItems();
-          });
-          li.appendChild(name);
-          li.appendChild(remove);
-          savedList.appendChild(li);
-        });
-      }
-
-      saveButtons.forEach((button) => {
-        const product = button.dataset.product;
-        const isSaved = items.includes(product);
-        button.classList.toggle('is-saved', isSaved);
-        button.textContent = isSaved ? 'Guardado' : 'Guardar pieza';
-      });
-    }
-
-    saveButtons.forEach((button) => {
-      button.addEventListener('click', () => {
-        const product = button.dataset.product;
-        const items = getSavedItems();
-        if (items.includes(product)) {
-          setSavedItems(items.filter((item) => item !== product));
-        } else {
-          setSavedItems([...items, product]);
-        }
-        renderSavedItems();
-      });
-    });
-
-    if (orderForm) {
-      orderForm.addEventListener('submit', (event) => {
-        event.preventDefault();
-        const items = getSavedItems();
-        const name = document.getElementById('customer-name').value.trim();
-        const email = document.getElementById('customer-email').value.trim();
-
-        if (items.length === 0) {
-          alert('Guarda al menos un collar antes de preparar el email.');
-          return;
-        }
-        if (!name || !email) {
-          alert('Rellena tu nombre y tu email.');
-          return;
-        }
-
-        const subject = 'Pedido de collares - Paso a Paso';
-        const body = `Hola!
-
-Me llamo ${name} y mi correo es ${email}.
-
-Me gustaria consultar estas piezas:
-
-${items.map((item) => `- ${item}`).join('\n')}
-
-Me podeis decir disponibilidad, precio y tiempo de preparacion?
-
-Gracias!`;
-
-        const mailto = `mailto:pasoapasoacc@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
-        if (emailPreview && emailBodyPreview && openEmailLink) {
-          emailPreview.hidden = false;
-          emailBodyPreview.textContent = body;
-          openEmailLink.href = mailto;
-        }
-      });
-    }
-
-    if (copyEmailButton) {
-      copyEmailButton.addEventListener('click', async () => {
-        const text = emailBodyPreview ? emailBodyPreview.textContent : '';
-        if (!text) return;
-        try {
-          await navigator.clipboard.writeText(text);
-          copyEmailButton.textContent = 'Copiado';
-          setTimeout(() => { copyEmailButton.textContent = 'Copiar'; }, 1600);
-        } catch (error) {
-          alert('No se ha podido copiar automaticamente. Puedes seleccionar el texto y copiarlo manualmente.');
-        }
-      });
-    }
-
-    renderSavedItems();
-  </script>
 </body>
 </html>
