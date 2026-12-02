@@ -1152,7 +1152,7 @@ button, input { font: inherit; color: inherit; }
 @media (max-width: 860px) {
   .offer { position: static; transform: rotate(-8deg); margin: 24px auto 0; }
   .hero-inner, .page-hero-inner, .about, .cta-inner { grid-template-columns: 1fr; }
-  .hero-visual { max-width: 460px; }
+  .hero-visual { width: 100%; max-width: 460px; justify-self: center; }
   .hero-copy { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr); }
   .tiles.is-three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tiles.is-three .tile:last-child:nth-child(odd) { grid-column: span 2; aspect-ratio: 8 / 5; }
@@ -1166,7 +1166,11 @@ button, input { font: inherit; color: inherit; }
 
 @media (max-width: 520px) {
   .hero-copy { grid-template-columns: 1fr; }
+  /* Móvil: logo, frase y botones centrados */
+  .hero-copy { justify-items: center; text-align: center; }
   .hero-brand { width: min(240px, 66vw); }
+  .hero-copy .lead { margin-left: auto; margin-right: auto; }
+  .hero-actions { justify-content: center; }
   .tiles, .tiles.is-three { grid-template-columns: 1fr 1fr; gap: 10px; }
   .tile-body { left: 12px; right: 12px; bottom: 12px; }
   .tile-arrow { display: none; }
